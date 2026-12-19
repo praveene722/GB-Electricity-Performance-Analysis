@@ -38,12 +38,12 @@ This independent analysis uses NESO half-hourly data to examine Great Britain's 
 
 ### Project Resources
 
-- [Interactive Power BI dashboard](03_Dashboard/GB_Electricity_Dashboard.pbix)
-- [Data preparation workbooks and cleaned datasets](01_Data/)
-- SQL queries: [Data validation](02_SQL_Queries/01_Data_Validation.sql), [Data modelling](02_SQL_Queries/02_Data_Modelling.sql), [Data reconciliation](02_SQL_Queries/03_Data_Reconciliation.sql), [KPI validation](02_SQL_Queries/04_KPI_Validation.sql)
-- [Excel supporting analysis](04_Supporting_Analysis_and_Documentation/GB_Electricity_Supporting_Analysis.xlsx)
-- [Technical documentation](04_Supporting_Analysis_and_Documentation/GB_Electricity_Technical_Documentation.xlsx)
-- Original NESO datasets: [Historic GB Generation Mix](https://www.neso.energy/data-portal/historic-generation-mix) and [Historic Demand Data](https://www.neso.energy/data-portal/historic-demand-data).
+- See the interactive electricity supply and demand dashboard: [Power BI dashboard](03_Dashboard/GB_Electricity_Dashboard.pbix).
+- See the raw datasets, data preparation workbooks and cleaned datasets: [Data files](01_Data/).
+- See the queries used for data validation, modelling, reconciliation and KPI checks: [Data validation](02_SQL_Queries/01_Data_Validation.sql), [Data modelling](02_SQL_Queries/02_Data_Modelling.sql), [Data reconciliation](02_SQL_Queries/03_Data_Reconciliation.sql), [KPI validation](02_SQL_Queries/04_KPI_Validation.sql).
+- See the Excel calculations and tables supporting the findings: [Supporting analysis](04_Supporting_Analysis_and_Documentation/GB_Electricity_Supporting_Analysis.xlsx).
+- See the methodology, data definitions, quality checks and calculations: [Technical documentation](04_Supporting_Analysis_and_Documentation/GB_Electricity_Technical_Documentation.xlsx).
+- See the original datasets on the NESO data portal: [Historic GB Generation Mix](https://www.neso.energy/data-portal/historic-generation-mix) and [Historic Demand Data](https://www.neso.energy/data-portal/historic-demand-data).
 
 ## North Star Metrics
 
@@ -78,23 +78,15 @@ In 2021–2025, generation totalled 1,419.42 TWh, renewable electricity 561.04 T
 
 ## Dataset Structure and ERD
 
-NESO Historic GB Generation Mix and Historic Demand Data each contain 87,648 cleaned half-hourly observations (2021–2025).
-
-Power Query consolidated annual demand files and cleaned both datasets. SQL Server handled validation, reconciliation and modelling. Four views feed Power BI and Excel: supply, generation sources, demand and interconnectors.
-
-A shared date dimension filters four views through one-to-many relationships. Measures and supporting tables enable period selection, aggregation and visualisation. The documentation workbook details fields, calculations, relationships and checks.
+Each cleaned NESO dataset contains 87,648 half-hourly observations (2021–2025). The Power BI model uses one shared date dimension with one-to-many relationships to four analytical views.
 
 <p align="center"><a href="assets/erd.png"><img src="assets/erd.png" alt="Simplified Power BI entity relationship diagram" width="520"></a></p>
 
-*Power BI model: four active one-to-many date relationships, filtering from Dim_Date. Selected fields and logical data types are shown; disconnected selector tables and automatic date tables are omitted for clarity.*
-
 ## Insights Deep-Dive
-
-_Compact supporting tables can be opened at full size; [text versions of all supporting tables](assets/supporting_tables.md) are also available._
 
 ### 1. Electricity Supply and Demand Trends
 
-<p align="center"><a href="assets/kpi_summary.png"><img src="assets/kpi_summary.png" alt="Generation, renewable electricity and national demand KPIs" width="100%"></a></p>
+<p align="center"><a href="assets/kpi_summary.png"><img src="assets/kpi_summary.png" alt="Generation, renewable electricity and national demand KPIs" width="1200"></a></p>
 
 <table width="100%">
 <tr>
@@ -118,12 +110,12 @@ _Compact supporting tables can be opened at full size; [text versions of all sup
 
 <table width="100%">
 <tr>
-<td width="58%" valign="top">
+<td width="60%" valign="middle">
 
-<a href="assets/total_generation.png"><img src="assets/total_generation.png" alt="Monthly total electricity generation" width="100%"></a>
+<a href="assets/total_generation.png"><img src="assets/total_generation.png" alt="Monthly total electricity generation" width="580"></a>
 
 </td>
-<td width="42%" valign="top">
+<td width="40%" valign="middle">
 
 <ul>
 <li><strong>Contraction and recovery:</strong> Generation rose 1.73% (2022), fell 5.24% to 274.60 TWh (2023), then recovered 5.33% to 289.23 TWh (2025), just below the 2022 peak.</li>
@@ -158,21 +150,24 @@ _Supporting Analysis: SA02 – Domestic vs Total Electricity Generation; SA03 �
 
 <table width="100%">
 <tr>
-<td width="58%" valign="top">
+<td width="60%" valign="middle">
 
-<a href="assets/renewable_generation.png"><img src="assets/renewable_generation.png" alt="Monthly renewable electricity generation" width="100%"></a>
+<a href="assets/renewable_generation.png"><img src="assets/renewable_generation.png" alt="Monthly renewable electricity generation" width="580"></a>
 
 </td>
-<td width="42%" valign="top">
+<td width="40%" valign="middle">
 
 <ul>
 <li><strong>Sustained expansion:</strong> Renewables rose annually from 96.22 to 127.81 TWh (+32.82%); share rose from 33.78% to 44.19% (+10.41 pp).</li>
-<li><strong>Uneven growth:</strong> Annual growth: +13.06% (2022), +0.29% (2023), +9.18% (2024), +7.29% (2025). In 2023, total generation fell 5.24%; renewable share rose 2.19 pp despite minimal output growth. Assess both share and volume.</li>
 </ul>
 
 </td>
 </tr>
 </table>
+
+<ul>
+<li><strong>Uneven growth:</strong> Annual growth: +13.06% (2022), +0.29% (2023), +9.18% (2024), +7.29% (2025). In 2023, total generation fell 5.24%; renewable share rose 2.19 pp despite minimal output growth. Assess both share and volume.</li>
+</ul>
 
 <ul>
 <li><strong>Seasonality and extremes:</strong> December averaged 11.37 TWh, 45.37% above July (7.82 TWh). Monthly output ranged from 5.87 TWh (July 2021) to 13.05 TWh (December 2025).</li>
@@ -186,21 +181,24 @@ Energy strategy and system planning teams should assess diversification and flex
 
 <table width="100%">
 <tr>
-<td width="58%" valign="top">
+<td width="60%" valign="middle">
 
-<a href="assets/national_demand.png"><img src="assets/national_demand.png" alt="Monthly national electricity demand" width="100%"></a>
+<a href="assets/national_demand.png"><img src="assets/national_demand.png" alt="Monthly national electricity demand" width="580"></a>
 
 </td>
-<td width="42%" valign="top">
+<td width="40%" valign="middle">
 
 <ul>
 <li><strong>Contraction and stabilisation:</strong> Demand fell 8.09%, from 248.30 TWh (2021) to 228.21 TWh (2023), rose 1.18% (2024), then fell 0.76% (2025). It ended 0.41% above 2023 and 7.72% below 2021.</li>
-<li><strong>Seasonality and extremes:</strong> January averaged 24.16 TWh, 46.89% above June (16.45 TWh). Monthly demand ranged from 15.73 TWh (June 2025) to 25.13 TWh (January 2021).</li>
 </ul>
 
 </td>
 </tr>
 </table>
+
+<ul>
+<li><strong>Seasonality and extremes:</strong> January averaged 24.16 TWh, 46.89% above June (16.45 TWh). Monthly demand ranged from 15.73 TWh (June 2025) to 25.13 TWh (January 2021).</li>
+</ul>
 
 <table width="100%">
 <tr>
@@ -230,12 +228,12 @@ Stable total generation masked a shift from conventional sources towards renewab
 
 <table width="100%">
 <tr>
-<td width="58%" valign="top">
+<td width="60%" valign="middle">
 
-<a href="assets/generation_mix_by_source.png"><img src="assets/generation_mix_by_source.png" alt="Annual electricity mix by source" width="100%"></a>
+<a href="assets/generation_mix_by_source.png"><img src="assets/generation_mix_by_source.png" alt="Annual electricity mix by source" width="580"></a>
 
 </td>
-<td width="42%" valign="top">
+<td width="40%" valign="middle">
 
 <ul>
 <li><strong>Leading sources:</strong> Gas supplied 455.15 TWh (32.07%), wind 386.84 TWh (27.25%) and nuclear 198.96 TWh (14.02%): 73.34% combined.</li>
@@ -280,12 +278,12 @@ Generation rose just 4.36 TWh as renewable and import growth offset conventional
 
 <table width="100%">
 <tr>
-<td width="58%" valign="top">
+<td width="60%" valign="middle">
 
-<a href="assets/generation_mix_by_category.png"><img src="assets/generation_mix_by_category.png" alt="Annual electricity mix by generation category" width="100%"></a>
+<a href="assets/generation_mix_by_category.png"><img src="assets/generation_mix_by_category.png" alt="Annual electricity mix by generation category" width="580"></a>
 
 </td>
-<td width="42%" valign="top">
+<td width="40%" valign="middle">
 
 <ul>
 <li><strong>Conventional share:</strong> Gas, coal and nuclear fell from 54.64% to 38.54% of generation (−16.11 pp).</li>
@@ -329,12 +327,12 @@ System planners and energy strategy managers should assess renewables alongside 
 
 <table width="100%">
 <tr>
-<td width="58%" valign="top">
+<td width="60%" valign="middle">
 
-<a href="assets/renewable_generation_by_source.png"><img src="assets/renewable_generation_by_source.png" alt="Renewable electricity generation by source" width="100%"></a>
+<a href="assets/renewable_generation_by_source.png"><img src="assets/renewable_generation_by_source.png" alt="Renewable electricity generation by source" width="580"></a>
 
 </td>
-<td width="42%" valign="top">
+<td width="40%" valign="middle">
 
 <ul>
 <li><strong>Concentration:</strong> Wind supplied 386.84 TWh (68.95%) of renewables, then biomass (15.35%), solar (12.72%) and hydro (2.99%). Wind and solar supplied 81.67% combined.</li>
@@ -411,12 +409,12 @@ Seasonal complementarity supports diversification but cannot prove solar availab
 
 <table width="100%">
 <tr>
-<td width="58%" valign="top">
+<td width="60%" valign="middle">
 
-<a href="assets/generation_vs_demand.png"><img src="assets/generation_vs_demand.png" alt="Electricity generation versus national and additional transmission demand" width="100%"></a>
+<a href="assets/generation_vs_demand.png"><img src="assets/generation_vs_demand.png" alt="Electricity generation versus national and additional transmission demand" width="580"></a>
 
 </td>
-<td width="42%" valign="top">
+<td width="40%" valign="middle">
 
 <ul>
 <li><strong>Aligned seasonality:</strong> Generation and national demand generally rose in winter and fell in summer, providing planning benchmarks.</li>
@@ -456,7 +454,23 @@ Different accounting boundaries preclude treating the difference as surplus, unu
 
 #### Electricity Imports and Exports by Interconnector — Increasing but concentrated net imports
 
-<p align="center"><a href="assets/interconnector_flows.png"><img src="assets/interconnector_flows.png" alt="Electricity imports and exports by interconnector" width="100%"></a></p>
+<table width="100%">
+<tr>
+<td width="50%" valign="middle">
+
+<a href="assets/interconnector_flows.png"><img src="assets/interconnector_flows.png" alt="Electricity imports and exports by interconnector" width="420"></a>
+
+</td>
+<td width="50%" valign="middle">
+
+<ul>
+<li><strong>Net importing position:</strong> Imports: 166.62 TWh; exports: 57.31 TWh; net imports: 109.31 TWh.</li>
+<li><strong>Rising net imports:</strong> Annual net imports rose 28.58%, from 24.85 to 31.95 TWh, after peaking at 33.30 TWh in 2024.</li>
+</ul>
+
+</td>
+</tr>
+</table>
 
 Scope: Nine interconnectors; Greenlink lacked usable flow data (see caveats).
 
@@ -473,8 +487,8 @@ Scope: Nine interconnectors; Greenlink lacked usable flow data (see caveats).
 <td width="52%" valign="top">
 
 <ul>
-<li><strong>Net importing position:</strong> Imports: 166.62 TWh; exports: 57.31 TWh; net imports: 109.31 TWh.</li>
-<li><strong>Rising net imports:</strong> Annual net imports rose 28.58%, from 24.85 to 31.95 TWh, after peaking at 33.30 TWh in 2024.</li>
+
+
 <li><strong>2022 reversal:</strong> Net exports reached 4.20 TWh; gross exports were 20.45 TWh (35.68% of five-year exports). This bidirectional reversal warrants commercial review of price differentials, availability and market conditions.</li>
 </ul>
 
@@ -525,7 +539,23 @@ Commercial and operations teams should compare flows with transfer capacity, out
 
 #### Average Demand Level by Month and Hour — Persistent evening peaks and seasonal variation
 
-<p align="center"><a href="assets/demand_heatmap.png"><img src="assets/demand_heatmap.png" alt="Average demand level by month and hour" width="100%"></a></p>
+<table width="100%">
+<tr>
+<td width="50%" valign="middle">
+
+<a href="assets/demand_heatmap.png"><img src="assets/demand_heatmap.png" alt="Average demand level by month and hour" width="420"></a>
+
+</td>
+<td width="50%" valign="middle">
+
+<ul>
+<li><strong>Peak timing:</strong> Peaks: November–January 17:00; April–September 19:00; February, March and October 18:00. Adapt operational monitoring by season.</li>
+<li><strong>Heatmap extremes:</strong> January 17:00 averaged 41.22 GW, 2.29 times August 04:00 (17.98 GW).</li>
+</ul>
+
+</td>
+</tr>
+</table>
 
 <table width="100%">
 <tr>
@@ -547,9 +577,9 @@ Commercial and operations teams should compare flows with transfer capacity, out
 </table>
 
 <ul>
-<li><strong>Peak timing:</strong> Peaks: November–January 17:00; April–September 19:00; February, March and October 18:00. Adapt operational monitoring by season.</li>
+
 <li><strong>Overnight troughs:</strong> All months bottomed at 04:00. January's trough (23.27 GW) was 29.41% above August's (17.98 GW).</li>
-<li><strong>Heatmap extremes:</strong> January 17:00 averaged 41.22 GW, 2.29 times August 04:00 (17.98 GW).</li>
+
 </ul>
 
 _Supporting Analysis: SA10 – Seasonal Electricity Demand Levels._
