@@ -17,7 +17,7 @@
   - [Domestic Generation and Supply Dependencies](#1-distinguish-domestic-generation-performance-from-overall-supply-growth)
   - [Renewable Diversification](#2-evaluate-solar-expansion-as-a-complement-to-wind-generation)
   - [Peak Demand and Capacity Planning](#3-investigate-persistent-peak-demand-before-revising-capacity-requirements)
-  - [Generation Technology Performance](#4-investigate-the-contrasting-performance-of-gas-nuclear-and-biomass-generation)
+  - [Generation Source Performance](#4-investigate-the-contrasting-performance-of-gas-nuclear-and-biomass-generation)
   - [Interconnector Exposure and Flow Patterns](#5-assess-exposure-to-major-interconnectors-and-changing-flow-patterns)
   - [Seasonal Operational Planning](#6-introduce-season-specific-operational-planning-windows)
 - [Clarifying Questions, Assumptions and Caveats](#clarifying-questions-assumptions-and-caveats)
