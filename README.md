@@ -52,8 +52,6 @@ The key insights and recommendations focus on the following areas to analyse sup
 - **Renewable Electricity (TWh):** Electricity from wind, solar, hydro and biomass.
 - **National Demand (TWh):** Total national electricity demand in the selected period.
 
-Supporting metrics: renewable energy percentage; monthly average generation and demand; source contribution; additional transmission demand; imports, exports and net imports (TWh); and minimum, average and peak demand (GW). Comparisons span time, technologies, interconnectors, seasons and hours.
-
 ## Executive Summary
 
 In 2021–2025, generation totalled 1,419.42 TWh, renewable electricity 561.04 TWh (39.53%) and national demand 1,169.78 TWh. Stable generation masked major supply and demand shifts.
@@ -77,7 +75,7 @@ In 2021–2025, generation totalled 1,419.42 TWh, renewable electricity 561.04 T
 
 ## Dataset Structure and ERD
 
-Each cleaned NESO dataset contains 87,648 half-hourly observations (2021–2025). The Power BI model uses one shared date dimension with one-to-many relationships to four analytical views.
+Each cleaned NESO dataset contains 87,648 half-hourly observations (2021–2025). The Power BI model uses a shared date dimension with one-to-many relationships to four analytical views.
 
 <p align="center"><a href="assets/erd.png"><img src="assets/erd.png" alt="Simplified Power BI entity relationship diagram" width="520"></a></p>
 
