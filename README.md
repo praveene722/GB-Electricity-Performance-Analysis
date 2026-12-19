@@ -457,7 +457,7 @@ Different accounting boundaries preclude treating the difference as surplus, unu
 </tr>
 </table>
 
-Scope: Nine interconnectors; Greenlink lacked usable flow data (see caveats).
+_Scope: Nine interconnectors; Greenlink lacked usable flow data (see caveats)._
 
 #### Overall Interconnector Performance
 
