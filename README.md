@@ -46,7 +46,7 @@ This independent analysis uses NESO half-hourly data to examine Great Britain's 
 
 ## North Star Metrics
 
-The key insights and recommendations focus on the following areas to measure supply and demand:
+The key insights and recommendations focus on the following areas to analyse supply and demand:
 
 - **Generation (TWh):** Total electricity supply, including imports and storage output.
 - **Renewable Electricity (TWh):** Electricity from wind, solar, hydro and biomass.
