@@ -54,7 +54,7 @@ The key insights and recommendations focus on the following areas to analyse sup
 
 ## Executive Summary
 
-In 2021–2025, generation totalled 1,419.42 TWh, renewable electricity 561.04 TWh (39.53%) and national demand 1,169.78 TWh. Stable generation masked major supply and demand shifts.
+In 2021–2025, generation totalled 1,419.42 TWh, renewable electricity 561.04 TWh (39.53%) and national demand 1,169.78 TWh. Although total generation ended the period close to its 2021 level, the sources supplying electricity changed substantially. Annual demand declined, but peak requirements remained comparatively high.
 
 ### Key Findings
 
@@ -95,7 +95,7 @@ Each cleaned NESO dataset contains 87,648 half-hourly observations (2021–2025)
 </td>
 <td width="40%" valign="top">
 
-<p>Monthly averages were 23.66 TWh for generation and 19.50 TWh for demand. The three North Star metrics show contrasting trends.</p>
+<p>Monthly averages were 23.66 TWh for generation and 19.50 TWh for demand. The annual comparison shows that renewable electricity expanded considerably while total generation remained relatively stable and national demand settled at a lower level.</p>
 </td>
 </tr>
 </table>
@@ -150,7 +150,7 @@ Each cleaned NESO dataset contains 87,648 half-hourly observations (2021–2025)
 <td width="40%" valign="middle">
 
 <ul>
-<li><strong>Sustained expansion:</strong> Renewables rose annually from 96.22 to 127.81 TWh (+32.82%); share rose from 33.78% to 44.19% (+10.41 pp).</li>
+<li><strong>Sustained expansion:</strong> Renewable output increased every year, from 96.22 TWh in 2021 to 127.81 TWh in 2025 (+32.82%). Its share rose from 33.78% to 44.19% (+10.41 pp), showing that renewables became more important to supply even without substantial growth in total generation.</li>
 </ul>
 
 </td>
@@ -158,7 +158,7 @@ Each cleaned NESO dataset contains 87,648 half-hourly observations (2021–2025)
 </table>
 
 <ul>
-<li><strong>Uneven growth:</strong> Annual growth: +13.06% (2022), +0.29% (2023), +9.18% (2024), +7.29% (2025). In 2023, total generation fell 5.24%; renewable share rose 2.19 pp despite minimal output growth. Assess both share and volume.</li>
+<li><strong>Uneven growth:</strong> Annual growth: +13.06% (2022), +0.29% (2023), +9.18% (2024), +7.29% (2025). In 2023, total generation fell 5.24%; renewable share rose 2.19 pp despite minimal output growth. This illustrates why energy strategy teams should assess renewable volumes alongside percentage shares.</li>
 </ul>
 
 <ul>
@@ -179,7 +179,7 @@ Energy strategy and system planning teams should assess diversification and flex
 <td width="40%" valign="middle">
 
 <ul>
-<li><strong>Contraction and stabilisation:</strong> Demand fell 8.09%, from 248.30 TWh (2021) to 228.21 TWh (2023), rose 1.18% (2024), then fell 0.76% (2025). It ended 0.41% above 2023 and 7.72% below 2021.</li>
+<li><strong>Contraction and stabilisation:</strong> Demand fell 8.09%, from 248.30 TWh (2021) to 228.21 TWh (2023), rose 1.18% (2024), then fell 0.76% (2025). By 2025, demand was only 0.41% above its 2023 level and remained 7.72% below 2021, suggesting stabilisation rather than a sustained recovery.</li>
 </ul>
 
 </td>
@@ -201,7 +201,7 @@ Energy strategy and system planning teams should assess diversification and flex
 <td width="48%" valign="top">
 
 <ul>
-<li><strong>Persistent peaks:</strong> Peak demand fell just 1.10%, from 46.43 to 45.92 GW, despite annual demand falling 7.72%. System planners should assess peak capacity separately.</li>
+<li><strong>Persistent peaks:</strong> Peak demand fell just 1.10%, from 46.43 to 45.92 GW, despite annual demand falling 7.72%. For system planners, this distinction matters: a decline in annual energy consumption does not necessarily reduce the capacity needed at times of highest demand.</li>
 </ul>
 
 </td>
@@ -210,7 +210,7 @@ Energy strategy and system planning teams should assess diversification and flex
 
 ### 2. Electricity Generation Mix
 
-Stable total generation masked a shift from conventional sources towards renewables and imports.
+Relatively stable total generation concealed a substantial redistribution between conventional sources, renewables and imports. The source and category comparisons distinguish which technologies gained or lost importance.
 
 #### Annual Electricity Mix by Source — Wind overtakes gas as the leading source
 
@@ -253,12 +253,12 @@ Stable total generation masked a shift from conventional sources towards renewab
 </table>
 
 <ul>
-<li><strong>Solar growth:</strong> Solar led renewable percentage growth (+58.25%); wind led absolute growth. Portfolio managers should assess both.</li>
+<li><strong>Solar growth:</strong> Solar grew fastest among renewable technologies (+58.25%), while wind contributed the largest absolute increase. Portfolio managers should consider both growth measures, as a high growth rate can reflect a smaller starting base.</li>
 </ul>
 
 _Note: The 2025 coal value (0.00 TWh) and change (−100.00%) are rounded; actual output was 0.000123 TWh (123 MWh)._
 
-Generation rose just 4.36 TWh as renewable and import growth offset conventional declines.
+Total generation increased by only 4.36 TWh. The expansion of renewables and imports largely offset conventional declines, so the modest net increase understates the shift in the generation mix.
 
 #### Annual Electricity Mix by Generation Category — Renewables surpass conventional generation
 
@@ -320,7 +320,7 @@ System planners and energy strategy managers should assess renewables alongside 
 
 <ul>
 <li><strong>Concentration:</strong> Wind supplied 386.84 TWh (68.95%) of renewables, then biomass (15.35%), solar (12.72%) and hydro (2.99%). Wind and solar supplied 81.67% combined.</li>
-<li><strong>Wind-led expansion:</strong> Wind supplied 23.67 TWh (74.95%) of net renewable growth. Its renewable share peaked at 72.36% in 2023, then fell to 67.17% in 2025 despite rising output.</li>
+<li><strong>Wind-led expansion:</strong> Wind supplied 23.67 TWh (74.95%) of net renewable growth. Its share of renewable electricity peaked at 72.36% in 2023 before falling to 67.17% in 2025 despite rising output, as the other renewable sources grew collectively.</li>
 </ul>
 
 </td>
@@ -338,7 +338,7 @@ System planners and energy strategy managers should assess renewables alongside 
 <td width="38%" valign="top">
 
 <ul>
-<li><strong>Solar acceleration:</strong> Solar rose 58.25%; about two-thirds of growth occurred in 2024–2025. Its renewable share rose from 12.26% to 14.60%.</li>
+<li><strong>Solar acceleration:</strong> Solar output rose 58.25%, with about two-thirds of the increase occurring in 2024–2025. Its share of renewable generation grew from 12.26% to 14.60%, modestly reducing the dominance of wind.</li>
 </ul>
 
 </td>
@@ -347,7 +347,7 @@ System planners and energy strategy managers should assess renewables alongside 
 
 <ul>
 <li><strong>Biomass variability:</strong> Biomass fell 29.76% (2021–2023), then recovered 49.22% to 19.93 TWh in 2025. Share fell from 19.76% to 15.60%; investigate availability, maintenance and fuel supply.</li>
-<li><strong>Hydro:</strong> The smallest renewable source grew 3.98%, but its share fell from 3.36% to 2.63%.</li>
+<li><strong>Hydro:</strong> Hydro remained the smallest renewable source. Output grew 3.98%, but its share fell from 3.36% to 2.63% as renewable electricity expanded more rapidly overall.</li>
 </ul>
 
 Wind and solar drove 96.69% of net renewable growth; portfolio managers should assess this concentration when diversifying.
@@ -367,7 +367,7 @@ Wind and solar drove 96.69% of net renewable growth; portfolio managers should a
 <ul>
 <li><strong>Wind:</strong> Winter output averaged 8.36 TWh/month, 78.61% above summer (4.68 TWh); December averaged 9.08 TWh and July 4.31 TWh.</li>
 <li><strong>Solar:</strong> Summer averaged 1.88 TWh/month vs 0.42 TWh in winter; June peaked at 2.05 TWh and December fell to 0.27 TWh.</li>
-<li><strong>Complementarity:</strong> Higher summer solar (1.46 TWh/month) offset about 40% of lower wind output (3.68 TWh/month).</li>
+<li><strong>Complementarity:</strong> Summer solar produced an additional 1.46 TWh/month compared with winter, offsetting about 40% of the seasonal reduction in wind output (3.68 TWh/month).</li>
 </ul>
 
 </td>
@@ -397,7 +397,7 @@ Seasonal complementarity supports diversification but cannot prove solar availab
 <td width="40%" valign="middle">
 
 <ul>
-<li><strong>Aligned seasonality:</strong> Generation and national demand generally rose in winter and fell in summer, providing planning benchmarks.</li>
+<li><strong>Aligned seasonality:</strong> Generation and national demand generally rose in winter and fell in summer. These recurring patterns provide a starting point for seasonal planning, but monthly totals do not show whether supply coincided with demand at shorter intervals.</li>
 <li><strong>Additional transmission demand:</strong> National demand totalled 1,169.78 TWh; additional transmission demand was 92.69 TWh (7.34% of transmission system demand).</li>
 </ul>
 
@@ -417,7 +417,7 @@ Seasonal complementarity supports diversification but cannot prove solar availab
 
 <ul>
 <li><strong>Changing composition:</strong> National demand fell 7.72%, but transmission system demand fell just 3.55% as additional demand rose from 11.11 to 21.07 TWh.</li>
-<li><strong>Exceptional 2022:</strong> Additional demand peaked at 27.13 TWh (10.42% of transmission system demand), coinciding with net exports. Investigate without assuming causation.</li>
+<li><strong>Exceptional 2022:</strong> Additional demand peaked at 27.13 TWh (10.42% of transmission system demand), coinciding with net exports. The timing warrants investigation into additional demand components and cross-border flows, without assuming that exports alone caused the increase.</li>
 </ul>
 
 </td>
@@ -425,7 +425,7 @@ Seasonal complementarity supports diversification but cannot prove solar availab
 </table>
 
 <ul>
-<li><strong>Widening difference:</strong> Generation minus transmission system demand rose annually from 25.45 to 39.02 TWh; monthly averages rose from 2.12 to 3.25 TWh (five-year average 2.62 TWh).</li>
+<li><strong>Widening difference:</strong> The annual difference between generation and transmission system demand widened from 25.45 TWh in 2021 to 39.02 TWh in 2025. The corresponding monthly averages grew from 2.12 to 3.25 TWh, compared with 2.62 TWh over the full period.</li>
 </ul>
 
 Different accounting boundaries preclude treating the difference as surplus, unused capacity or oversupply. Monthly totals cannot establish half-hourly adequacy.
@@ -442,7 +442,7 @@ Different accounting boundaries preclude treating the difference as surplus, unu
 <td width="50%" valign="middle">
 
 <ul>
-<li><strong>Net importing position:</strong> Imports: 166.62 TWh; exports: 57.31 TWh; net imports: 109.31 TWh.</li>
+<li><strong>Net importing position:</strong> Over the five years, Great Britain imported 166.62 TWh and exported 57.31 TWh across the nine included interconnectors, resulting in net imports of 109.31 TWh.</li>
 <li><strong>Rising net imports:</strong> Annual net imports rose 28.58%, from 24.85 to 31.95 TWh, after peaking at 33.30 TWh in 2024.</li>
 </ul>
 
@@ -467,7 +467,7 @@ Scope: Nine interconnectors; Greenlink lacked usable flow data (see caveats).
 <ul>
 
 
-<li><strong>2022 reversal:</strong> Net exports reached 4.20 TWh; gross exports were 20.45 TWh (35.68% of five-year exports). This bidirectional reversal warrants commercial review of price differentials, availability and market conditions.</li>
+<li><strong>2022 reversal:</strong> Unlike the other four years, 2022 ended with net exports of 4.20 TWh. Gross exports reached 20.45 TWh, representing 35.68% of all exports over the five years. This bidirectional reversal warrants commercial review of price differentials, availability and market conditions.</li>
 </ul>
 
 </td>
@@ -491,7 +491,7 @@ Scope: Nine interconnectors; Greenlink lacked usable flow data (see caveats).
 <td width="41%" valign="top">
 
 <ul>
-<li><strong>Concentration:</strong> IFA (32.69 TWh) and NSL (31.31 TWh) supplied 58.55% of net imports, exposing supply to their availability.</li>
+<li><strong>Concentration:</strong> IFA (32.69 TWh) and NSL (31.31 TWh) accounted for 58.55% of net imports. Their combined contribution warrants particular attention when assessing potential supply disruptions.</li>
 <li><strong>NSL:</strong> Net imports rose from 1.41 to 8.96 TWh (+7.55 TWh), the largest absolute increase.</li>
 <li><strong>ELECLINK and VIKING:</strong> ELECLINK shifted from 3.10 TWh net exports (2022) to 5.89 TWh net imports (2025). VIKING fell from 3.66 TWh net imports (2024) to 2.54 TWh (2025).</li>
 </ul>
@@ -523,8 +523,8 @@ Commercial and operations teams should compare flows with transfer capacity, out
 <td width="50%" valign="middle">
 
 <ul>
-<li><strong>Peak timing:</strong> Peaks: November–January 17:00; April–September 19:00; February, March and October 18:00. Adapt operational monitoring by season.</li>
-<li><strong>Heatmap extremes:</strong> January 17:00 averaged 41.22 GW, 2.29 times August 04:00 (17.98 GW).</li>
+<li><strong>Peak timing:</strong> Average demand peaked at 17:00 in November–January, 19:00 in April–September and 18:00 in February, March and October. Operational monitoring should reflect this seasonal shift in timing.</li>
+<li><strong>Heatmap extremes:</strong> January at 17:00 had the highest average demand level (41.22 GW), 2.29 times the lowest average in August at 04:00 (17.98 GW).</li>
 </ul>
 
 </td>
@@ -552,7 +552,7 @@ Commercial and operations teams should compare flows with transfer capacity, out
 
 <ul>
 
-<li><strong>Overnight troughs:</strong> All months bottomed at 04:00. January's trough (23.27 GW) was 29.41% above August's (17.98 GW).</li>
+<li><strong>Overnight troughs:</strong> Average hourly demand reached its lowest level at 04:00 in every month. However, January's trough (23.27 GW) was 29.41% higher than August's (17.98 GW), showing that even overnight demand varies substantially by season.</li>
 
 </ul>
 
@@ -571,7 +571,7 @@ _Minimum and peak demand are individual half-hourly observations._
 <td width="57%" valign="top">
 
 <ul>
-<li><strong>Winter variability:</strong> Winter averaged 22.42 GW at 04:00 and 39.36 GW at 17:00: a 16.94 GW range, about 87% greater than summer's 9.08 GW.</li>
+<li><strong>Winter variability:</strong> Winter's average hourly demand ranged from 22.42 GW at 04:00 to 39.36 GW at 17:00. This 16.94 GW range was about 87% greater than summer's 9.08 GW, indicating a greater variation in supply requirements within a typical winter day.</li>
 <li><strong>Morning rise:</strong> Winter demand rose from 23.20 GW (05:00) to 33.12 GW (08:00), +42.73%. Operations managers should monitor availability and balancing.</li>
 <li><strong>Evening contrast:</strong> At 17:00, winter averaged 39.36 GW vs summer's 26.05 GW (13.32 GW difference).</li>
 </ul>
@@ -597,7 +597,7 @@ System and portfolio planners should combine seasonal ranges with plant data to 
 <ul>
 <li><strong>Maximum:</strong> 46.43 GW on 7 January 2021 at 17:00, consistent with winter evening peaks.</li>
 <li><strong>Minimum:</strong> 12.80 GW on 25 May 2025 at 14:30: an exceptional daytime rather than typical overnight trough.</li>
-<li><strong>Wider demand range:</strong> Average demand fell 7.71%, minimum 21.50% and peak just 1.10%; annual range widened 9.95%, from 30.12 to 33.12 GW.</li>
+<li><strong>Wider demand range:</strong> Average demand fell 7.71%, while the minimum fell 21.50% and the peak declined just 1.10%. The annual range widened 9.95%, from 30.12 to 33.12 GW, reinforcing the need to plan for both high and low demand conditions.</li>
 </ul>
 
 </td>
@@ -642,7 +642,7 @@ Operational and system planners should investigate balancing at peaks and trough
 
 - System planners: test individual and simultaneous IFA/NSL unavailability during winter evening peaks to estimate alternative supply needs.
 - Commercial and operations teams: investigate NEMO/BRITNED declines against price differentials, transfer capacity, outages and allocation.
-- Investigate market and operational causes of 2022 net exports.
+- Investigate the 2022 net-exporting position using cross-border price differences and link availability to understand when similar reversals might occur.
 - Review each link's gross imports, exports, net flow and direction on a rolling 12-month basis to separate commercial changes from infrastructure constraints.
 
 ### 6. Introduce season-specific operational planning windows
