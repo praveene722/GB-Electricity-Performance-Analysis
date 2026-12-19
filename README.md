@@ -17,7 +17,7 @@
   - [Domestic Generation and Supply Dependencies](#1-distinguish-domestic-generation-performance-from-overall-supply-growth)
   - [Renewable Diversification](#2-evaluate-solar-expansion-as-a-complement-to-wind-generation)
   - [Peak Demand and Capacity Planning](#3-investigate-persistent-peak-demand-before-revising-capacity-requirements)
-  - [Generation Technology Performance](#4-investigate-the-contrasting-performance-of-gas-nuclear-and-biomass-generation)
+  - [Generation Source Performance](#4-investigate-the-contrasting-performance-of-gas-nuclear-and-biomass-generation)
   - [Interconnector Exposure and Flow Patterns](#5-assess-exposure-to-major-interconnectors-and-changing-flow-patterns)
   - [Seasonal Operational Planning](#6-introduce-season-specific-operational-planning-windows)
 - [Clarifying Questions, Assumptions and Caveats](#clarifying-questions-assumptions-and-caveats)
@@ -113,12 +113,14 @@ Each cleaned NESO dataset contains 87,648 half-hourly observations (2021–2025)
 
 <ul>
 <li><strong>Contraction and recovery:</strong> Generation rose 1.73% (2022), fell 5.24% to 274.60 TWh (2023), then recovered 5.33% to 289.23 TWh (2025), just below the 2022 peak.</li>
-<li><strong>Seasonality and extremes:</strong> January averaged 27.51 TWh, 29.18% above June (21.30 TWh). Monthly output ranged from 20.23 TWh (June 2023) to 28.46 TWh (January 2025).</li>
+<li><strong>Seasonality and extremes:</strong> January averaged 27.51 TWh, 29.18% above June (21.30 TWh).</li>
 </ul>
 
 </td>
 </tr>
 </table>
+
+Monthly output ranged from 20.23 TWh (June 2023) to 28.46 TWh (January 2025).
 
 <table width="100%">
 <tr>
@@ -274,12 +276,13 @@ Total generation increased by only 4.36 TWh. The expansion of renewables and imp
 <ul>
 <li><strong>Conventional share:</strong> Gas, coal and nuclear fell from 54.64% to 38.54% of generation (−16.11 pp).</li>
 <li><strong>Renewable transition:</strong> Renewables overtook conventional generation in 2024 (42.40% vs 40.06%); the 2025 gap reached 5.65 pp.</li>
-<li><strong>Conventional decline:</strong> Non-renewables fell 44.20 TWh (−28.40%); gas accounted for 67.79% of the decline.</li>
 </ul>
 
 </td>
 </tr>
 </table>
+
+- **Conventional decline:** Non-renewables fell 44.20 TWh (−28.40%); gas accounted for 67.79% of the decline.
 
 <table width="100%">
 <tr>
@@ -320,12 +323,14 @@ System planners and energy strategy managers should assess renewables alongside 
 
 <ul>
 <li><strong>Concentration:</strong> Wind supplied 386.84 TWh (68.95%) of renewables, then biomass (15.35%), solar (12.72%) and hydro (2.99%). Wind and solar supplied 81.67% combined.</li>
-<li><strong>Wind-led expansion:</strong> Wind supplied 23.67 TWh (74.95%) of net renewable growth. Its share of renewable electricity peaked at 72.36% in 2023 before falling to 67.17% in 2025 despite rising output, as the other renewable sources grew collectively.</li>
+<li><strong>Wind-led expansion:</strong> Wind supplied 23.67 TWh (74.95%) of net renewable growth.</li>
 </ul>
 
 </td>
 </tr>
 </table>
+
+Wind’s share of renewable electricity peaked at 72.36% in 2023 before falling to 67.17% in 2025 despite rising output, as the other renewable sources grew collectively.
 
 <table width="100%">
 <tr>
@@ -397,13 +402,15 @@ Seasonal complementarity supports diversification but cannot prove solar availab
 <td width="40%" valign="middle">
 
 <ul>
-<li><strong>Aligned seasonality:</strong> Generation and national demand generally rose in winter and fell in summer. These recurring patterns provide a starting point for seasonal planning, but monthly totals do not show whether supply coincided with demand at shorter intervals.</li>
+<li><strong>Aligned seasonality:</strong> Generation and national demand generally rose in winter and fell in summer.</li>
 <li><strong>Additional transmission demand:</strong> National demand totalled 1,169.78 TWh; additional transmission demand was 92.69 TWh (7.34% of transmission system demand).</li>
 </ul>
 
 </td>
 </tr>
 </table>
+
+These recurring seasonal patterns provide a starting point for seasonal planning, but monthly totals do not show whether supply coincided with demand at shorter intervals.
 
 <table width="100%">
 <tr>
@@ -523,13 +530,15 @@ Commercial and operations teams should compare flows with transfer capacity, out
 <td width="50%" valign="middle">
 
 <ul>
-<li><strong>Peak timing:</strong> Average demand peaked at 17:00 in November–January, 19:00 in April–September and 18:00 in February, March and October. Operational monitoring should reflect this seasonal shift in timing.</li>
+<li><strong>Peak timing:</strong> Average demand peaked at 17:00 in November–January, 19:00 in April–September and 18:00 in February, March and October.</li>
 <li><strong>Heatmap extremes:</strong> January at 17:00 had the highest average demand level (41.22 GW), 2.29 times the lowest average in August at 04:00 (17.98 GW).</li>
 </ul>
 
 </td>
 </tr>
 </table>
+
+Operational monitoring should reflect this seasonal shift in timing.
 
 <table width="100%">
 <tr>
