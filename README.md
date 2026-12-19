@@ -39,7 +39,7 @@ This independent analysis uses NESO half-hourly data to examine Great Britain's 
 ### Project Resources
 
 - See the interactive dashboard: [Power BI dashboard](03_Dashboard/GB_Electricity_Dashboard.pbix).
-- See the raw datasets, data preparation workbooks and cleaned datasets: [Data files](01_Data/).
+- See the raw data, data preparation and clean data: [Data files](01_Data/).
 - See the SQL queries used for data validation, modelling, reconciliation and KPI checks: [Data validation](02_SQL_Queries/01_Data_Validation.sql), [Data modelling](02_SQL_Queries/02_Data_Modelling.sql), [Data reconciliation](02_SQL_Queries/03_Data_Reconciliation.sql), [KPI validation](02_SQL_Queries/04_KPI_Validation.sql).
 - See the workbook with calculations and tables supporting the findings: [Supporting analysis](04_Supporting_Analysis_and_Documentation/GB_Electricity_Supporting_Analysis.xlsx).
 - See the methodology, data definitions, quality checks and calculations: [Technical documentation](04_Supporting_Analysis_and_Documentation/GB_Electricity_Technical_Documentation.xlsx).
