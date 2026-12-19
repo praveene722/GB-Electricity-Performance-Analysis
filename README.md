@@ -84,7 +84,7 @@ Power Query consolidated annual demand files and cleaned both datasets. SQL Serv
 
 A shared date dimension filters four views through one-to-many relationships. Measures and supporting tables enable period selection, aggregation and visualisation. The documentation workbook details fields, calculations, relationships and checks.
 
-<p align="center"><a href="assets/erd.png"><img src="assets/erd.png" alt="Simplified Power BI entity relationship diagram" width="610"></a></p>
+<p align="center"><a href="assets/erd.png"><img src="assets/erd.png" alt="Simplified Power BI entity relationship diagram" width="520"></a></p>
 
 *Power BI model: four active one-to-many date relationships, filtering from Dim_Date. Selected fields and logical data types are shown; disconnected selector tables and automatic date tables are omitted for clarity.*
 
@@ -92,20 +92,23 @@ A shared date dimension filters four views through one-to-many relationships. Me
 
 ### 1. Electricity Supply and Demand Trends
 
-<p align="center"><a href="assets/kpi_summary.png"><img src="assets/kpi_summary.png" alt="Generation, renewable electricity and national demand KPIs" width="820"></a></p>
+<p align="center"><a href="assets/kpi_summary.png"><img src="assets/kpi_summary.png" alt="Generation, renewable electricity and national demand KPIs" width="760"></a></p>
 
 Monthly averages were 23.66 TWh for generation and 19.50 TWh for demand. The three North Star metrics show contrasting trends.
 
 **Annual Electricity Performance (2021–2025)**
 
-| Year | Generation (TWh) | Renewable (TWh) | Demand (TWh) | Renewable (%) |
-| :--- | ---: | ---: | ---: | ---: |
-| 2021 | 284.87 | 96.22 | 248.30 | 33.78% |
-| 2022 | 289.78 | 108.79 | 233.21 | 37.54% |
-| 2023 | 274.60 | 109.11 | 228.21 | 39.73% |
-| 2024 | 280.94 | 119.12 | 230.90 | 42.40% |
-| 2025 | 289.23 | 127.81 | 229.14 | 44.19% |
-| **Overall change** | **+1.53%** | **+32.82%** | **−7.72%** | **+10.41 pp** |
+<table width="540">
+<thead><tr><th align="left">Year</th><th align="right">Generation<br>(TWh)</th><th align="right">Renewable<br>(TWh)</th><th align="right">Demand<br>(TWh)</th><th align="right">Renewable<br>(%)</th></tr></thead>
+<tbody>
+<tr><td align="left">2021</td><td align="right">284.87</td><td align="right">96.22</td><td align="right">248.30</td><td align="right">33.78%</td></tr>
+<tr><td align="left">2022</td><td align="right">289.78</td><td align="right">108.79</td><td align="right">233.21</td><td align="right">37.54%</td></tr>
+<tr><td align="left">2023</td><td align="right">274.60</td><td align="right">109.11</td><td align="right">228.21</td><td align="right">39.73%</td></tr>
+<tr><td align="left">2024</td><td align="right">280.94</td><td align="right">119.12</td><td align="right">230.90</td><td align="right">42.40%</td></tr>
+<tr><td align="left">2025</td><td align="right">289.23</td><td align="right">127.81</td><td align="right">229.14</td><td align="right">44.19%</td></tr>
+<tr><td align="left"><strong>Overall change</strong></td><td align="right"><strong>+1.53%</strong></td><td align="right"><strong>+32.82%</strong></td><td align="right"><strong>−7.72%</strong></td><td align="right"><strong>+10.41 pp</strong></td></tr>
+</tbody>
+</table>
 
 _Supporting Analysis: SA01 – Annual Electricity Performance._
 
@@ -113,16 +116,42 @@ _Supporting Analysis: SA01 – Annual Electricity Performance._
 
 <table width="100%">
 <tr>
-<td width="56%" valign="top">
+<td width="55%" valign="top">
 
-<a href="assets/total_generation.png"><img src="assets/total_generation.png" alt="Monthly total electricity generation" width="500"></a>
+<a href="assets/total_generation.png"><img src="assets/total_generation.png" alt="Monthly total electricity generation" width="460"></a>
 
 </td>
-<td width="44%" valign="top">
+<td width="45%" valign="top">
 
 <ul>
 <li><strong>Contraction and recovery:</strong> Generation rose 1.73% (2022), fell 5.24% to 274.60 TWh (2023), then recovered 5.33% to 289.23 TWh (2025), just below the 2022 peak.</li>
 <li><strong>Seasonality and extremes:</strong> January averaged 27.51 TWh, 29.18% above June (21.30 TWh). Monthly output ranged from 20.23 TWh (June 2023) to 28.46 TWh (January 2025).</li>
+</ul>
+
+</td>
+</tr>
+</table>
+
+<table width="100%">
+<tr>
+<td width="57%" valign="top">
+
+<strong>Domestic vs Total Generation</strong>
+
+<table width="430">
+<thead><tr><th align="left">Metric</th><th align="right">2021<br>(TWh)</th><th align="right">2025<br>(TWh)</th><th align="right">Change</th></tr></thead>
+<tbody>
+<tr><td align="left">Total generation</td><td align="right">284.87</td><td align="right">289.23</td><td align="right">+1.53%</td></tr>
+<tr><td align="left">Domestic generation</td><td align="right">253.72</td><td align="right">243.93</td><td align="right">−3.86%</td></tr>
+<tr><td align="left">Electricity imports</td><td align="right">29.35</td><td align="right">43.99</td><td align="right">+49.88%</td></tr>
+<tr><td align="left">Storage output</td><td align="right">1.80</td><td align="right">1.31</td><td align="right">−27.37%</td></tr>
+</tbody>
+</table>
+
+</td>
+<td width="43%" valign="top">
+
+<ul>
 <li><strong>Domestic decline:</strong> Total generation rose 1.53%, but domestic output fell 3.86% and imports rose 49.88%. Domestic share fell from 89.06% to 84.34%; leadership should distinguish overall supply recovery from domestic recovery.</li>
 </ul>
 
@@ -130,14 +159,6 @@ _Supporting Analysis: SA01 – Annual Electricity Performance._
 </tr>
 </table>
 
-**Domestic vs Total Generation**
-
-| Metric | 2021 (TWh) | 2025 (TWh) | Change |
-| :--- | ---: | ---: | ---: |
-| Total generation | 284.87 | 289.23 | +1.53% |
-| Domestic generation | 253.72 | 243.93 | −3.86% |
-| Electricity imports | 29.35 | 43.99 | +49.88% |
-| Storage output | 1.80 | 1.31 | −27.37% |
 
 _Supporting Analysis: SA02 – Domestic vs Total Electricity Generation; SA03 – Monthly Seasonality and Extremes._
 
@@ -145,22 +166,25 @@ _Supporting Analysis: SA02 – Domestic vs Total Electricity Generation; SA03 �
 
 <table width="100%">
 <tr>
-<td width="56%" valign="top">
+<td width="55%" valign="top">
 
-<a href="assets/renewable_generation.png"><img src="assets/renewable_generation.png" alt="Monthly renewable electricity generation" width="500"></a>
+<a href="assets/renewable_generation.png"><img src="assets/renewable_generation.png" alt="Monthly renewable electricity generation" width="460"></a>
 
 </td>
-<td width="44%" valign="top">
+<td width="45%" valign="top">
 
 <ul>
 <li><strong>Sustained expansion:</strong> Renewables rose annually from 96.22 to 127.81 TWh (+32.82%); share rose from 33.78% to 44.19% (+10.41 pp).</li>
 <li><strong>Uneven growth:</strong> Annual growth: +13.06% (2022), +0.29% (2023), +9.18% (2024), +7.29% (2025). In 2023, total generation fell 5.24%; renewable share rose 2.19 pp despite minimal output growth. Assess both share and volume.</li>
-<li><strong>Seasonality and extremes:</strong> December averaged 11.37 TWh, 45.37% above July (7.82 TWh). Monthly output ranged from 5.87 TWh (July 2021) to 13.05 TWh (December 2025).</li>
 </ul>
 
 </td>
 </tr>
 </table>
+
+<ul>
+<li><strong>Seasonality and extremes:</strong> December averaged 11.37 TWh, 45.37% above July (7.82 TWh). Monthly output ranged from 5.87 TWh (July 2021) to 13.05 TWh (December 2025).</li>
+</ul>
 
 _Supporting Analysis: SA01 – Annual Electricity Performance; SA03 – Monthly Seasonality and Extremes._
 
@@ -170,16 +194,44 @@ Energy strategy and system planning teams should assess diversification and flex
 
 <table width="100%">
 <tr>
-<td width="56%" valign="top">
+<td width="55%" valign="top">
 
-<a href="assets/national_demand.png"><img src="assets/national_demand.png" alt="Monthly national electricity demand" width="500"></a>
+<a href="assets/national_demand.png"><img src="assets/national_demand.png" alt="Monthly national electricity demand" width="460"></a>
 
 </td>
-<td width="44%" valign="top">
+<td width="45%" valign="top">
 
 <ul>
 <li><strong>Contraction and stabilisation:</strong> Demand fell 8.09%, from 248.30 TWh (2021) to 228.21 TWh (2023), rose 1.18% (2024), then fell 0.76% (2025). It ended 0.41% above 2023 and 7.72% below 2021.</li>
 <li><strong>Seasonality and extremes:</strong> January averaged 24.16 TWh, 46.89% above June (16.45 TWh). Monthly demand ranged from 15.73 TWh (June 2025) to 25.13 TWh (January 2021).</li>
+</ul>
+
+</td>
+</tr>
+</table>
+
+<table width="100%">
+<tr>
+<td width="57%" valign="top">
+
+<strong>Annual National Demand and Peak Demand</strong>
+
+<table width="430">
+<thead><tr><th align="left">Year</th><th align="right">Demand<br>(TWh)</th><th align="right">YoY Change</th><th align="right">Peak Demand<br>(GW)</th></tr></thead>
+<tbody>
+<tr><td align="left">2021</td><td align="right">248.30</td><td align="right">—</td><td align="right">46.43</td></tr>
+<tr><td align="left">2022</td><td align="right">233.21</td><td align="right">−6.08%</td><td align="right">46.15</td></tr>
+<tr><td align="left">2023</td><td align="right">228.21</td><td align="right">−2.14%</td><td align="right">44.11</td></tr>
+<tr><td align="left">2024</td><td align="right">230.90</td><td align="right">+1.18%</td><td align="right">45.20</td></tr>
+<tr><td align="left">2025</td><td align="right">229.14</td><td align="right">−0.76%</td><td align="right">45.92</td></tr>
+<tr><td align="left"><strong>Overall change</strong></td><td align="right"><strong>−7.72%</strong></td><td align="right">—</td><td align="right"><strong>−1.10%</strong></td></tr>
+</tbody>
+</table>
+
+</td>
+<td width="43%" valign="top">
+
+<ul>
 <li><strong>Persistent peaks:</strong> Peak demand fell just 1.10%, from 46.43 to 45.92 GW, despite annual demand falling 7.72%. System planners should assess peak capacity separately.</li>
 </ul>
 
@@ -187,16 +239,6 @@ Energy strategy and system planning teams should assess diversification and flex
 </tr>
 </table>
 
-**Annual National Demand and Peak Demand**
-
-| Year | Demand (TWh) | YoY Change | Peak Demand (GW) |
-| :--- | ---: | ---: | ---: |
-| 2021 | 248.30 | — | 46.43 |
-| 2022 | 233.21 | −6.08% | 46.15 |
-| 2023 | 228.21 | −2.14% | 44.11 |
-| 2024 | 230.90 | +1.18% | 45.20 |
-| 2025 | 229.14 | −0.76% | 45.92 |
-| **Overall change** | **−7.72%** | — | **−1.10%** |
 
 _Supporting Analysis: SA01 – Annual Electricity Performance; SA03 – Monthly Seasonality and Extremes; SA11 – Annual Electricity Demand Levels._
 
@@ -206,32 +248,46 @@ Stable total generation masked a shift from conventional sources towards renewab
 
 #### Annual Electricity Mix by Source — Wind overtakes gas as the leading source
 
-<p align="center"><a href="assets/generation_mix_by_source.png"><img src="assets/generation_mix_by_source.png" alt="Annual electricity mix by source" width="760"></a></p>
+<table width="100%">
+<tr>
+<td width="55%" valign="top">
 
-- **Leading sources:** Gas supplied 455.15 TWh (32.07%), wind 386.84 TWh (27.25%) and nuclear 198.96 TWh (14.02%): 73.34% combined.
-- **Gas decline:** Gas fell from 111.25 TWh (2022 peak) to 72.62 TWh (2024). Despite a 6.46% recovery in 2025, output remained 27.94% below 2021; share fell from 37.66% to 26.73%.
+<a href="assets/generation_mix_by_source.png"><img src="assets/generation_mix_by_source.png" alt="Annual electricity mix by source" width="460"></a>
+
+</td>
+<td width="45%" valign="top">
+
+<ul>
+<li><strong>Leading sources:</strong> Gas supplied 455.15 TWh (32.07%), wind 386.84 TWh (27.25%) and nuclear 198.96 TWh (14.02%): 73.34% combined.</li>
+<li><strong>Gas decline:</strong> Gas fell from 111.25 TWh (2022 peak) to 72.62 TWh (2024). Despite a 6.46% recovery in 2025, output remained 27.94% below 2021; share fell from 37.66% to 26.73%.</li></ul>
+
+</td>
+</tr>
+</table>
+
 - **Wind overtakes gas:** Wind rose annually from 62.17 to 85.85 TWh (+38.07%), overtaking gas in 2024 and reaching 29.68% of generation in 2025.
-
 - **Declining nuclear and coal generation:** Nuclear output fell 21.34% and coal fell from 4.97 TWh to effectively zero following closure of Ratcliffe-on-Soar, Britain's last coal-fired power station, on 30 September 2024. Their combined share fell from 16.99% to 11.81%. ([DESNZ, Energy Trends, March 2026](https://assets.publishing.service.gov.uk/media/69cd13235cf899414a0bc616/Energy_Trends_March_2026.pdf#page=5)).
-
 - **Import growth:** Imports rose 49.88%, from 29.35 to 43.99 TWh; share grew from 10.30% to 15.21%. Imports overtook nuclear in 2024 to rank third.
 - **Solar growth:** Solar led renewable percentage growth (+58.25%); wind led absolute growth. Portfolio managers should assess both.
 
 **Generation Source Performance (2021–2025)**
 
-| Source | 2021 (TWh) | 2025 (TWh) | Change (TWh) | Change (%) |
-| :--- | ---: | ---: | ---: | ---: |
-| Gas | 107.27 | 77.31 | −29.97 | −27.94% |
-| Wind | 62.17 | 85.85 | +23.67 | +38.07% |
-| Nuclear | 43.42 | 34.15 | −9.26 | −21.34% |
-| Imports | 29.35 | 43.99 | +14.64 | +49.88% |
-| Biomass | 19.02 | 19.93 | +0.92 | +4.81% |
-| Solar | 11.79 | 18.66 | +6.87 | +58.25% |
-| Coal | 4.97 | 0.00 | −4.97 | −100.00% |
-| Hydro | 3.24 | 3.37 | +0.13 | +3.98% |
-| Storage | 1.80 | 1.31 | −0.49 | −27.37% |
-| Other | 1.83 | 4.67 | +2.84 | +154.75% |
-| **Total** | **284.87** | **289.23** | **+4.36** | **+1.53%** |
+<table width="540">
+<thead><tr><th align="left">Source</th><th align="right">2021<br>(TWh)</th><th align="right">2025<br>(TWh)</th><th align="right">Change<br>(TWh)</th><th align="right">Change<br>(%)</th></tr></thead>
+<tbody>
+<tr><td align="left">Gas</td><td align="right">107.27</td><td align="right">77.31</td><td align="right">−29.97</td><td align="right">−27.94%</td></tr>
+<tr><td align="left">Wind</td><td align="right">62.17</td><td align="right">85.85</td><td align="right">+23.67</td><td align="right">+38.07%</td></tr>
+<tr><td align="left">Nuclear</td><td align="right">43.42</td><td align="right">34.15</td><td align="right">−9.26</td><td align="right">−21.34%</td></tr>
+<tr><td align="left">Imports</td><td align="right">29.35</td><td align="right">43.99</td><td align="right">+14.64</td><td align="right">+49.88%</td></tr>
+<tr><td align="left">Biomass</td><td align="right">19.02</td><td align="right">19.93</td><td align="right">+0.92</td><td align="right">+4.81%</td></tr>
+<tr><td align="left">Solar</td><td align="right">11.79</td><td align="right">18.66</td><td align="right">+6.87</td><td align="right">+58.25%</td></tr>
+<tr><td align="left">Coal</td><td align="right">4.97</td><td align="right">0.00</td><td align="right">−4.97</td><td align="right">−100.00%</td></tr>
+<tr><td align="left">Hydro</td><td align="right">3.24</td><td align="right">3.37</td><td align="right">+0.13</td><td align="right">+3.98%</td></tr>
+<tr><td align="left">Storage</td><td align="right">1.80</td><td align="right">1.31</td><td align="right">−0.49</td><td align="right">−27.37%</td></tr>
+<tr><td align="left">Other</td><td align="right">1.83</td><td align="right">4.67</td><td align="right">+2.84</td><td align="right">+154.75%</td></tr>
+<tr><td align="left"><strong>Total</strong></td><td align="right"><strong>284.87</strong></td><td align="right"><strong>289.23</strong></td><td align="right"><strong>+4.36</strong></td><td align="right"><strong>+1.53%</strong></td></tr>
+</tbody>
+</table>
 
 _Supporting Analysis: SA05 – Generation Source Performance._
 
@@ -241,33 +297,52 @@ Generation rose just 4.36 TWh as renewable and import growth offset conventional
 
 #### Annual Electricity Mix by Generation Category — Renewables surpass conventional generation
 
-<p align="center"><a href="assets/generation_mix_by_category.png"><img src="assets/generation_mix_by_category.png" alt="Annual electricity mix by generation category" width="690"></a></p>
+<table width="100%">
+<tr>
+<td width="55%" valign="top">
 
-- **Conventional share:** Gas, coal and nuclear fell from 54.64% to 38.54% of generation (−16.11 pp).
-- **Renewable transition:** Renewables overtook conventional generation in 2024 (42.40% vs 40.06%); the 2025 gap reached 5.65 pp.
+<a href="assets/generation_mix_by_category.png"><img src="assets/generation_mix_by_category.png" alt="Annual electricity mix by generation category" width="460"></a>
+
+</td>
+<td width="45%" valign="top">
+
+<ul>
+<li><strong>Conventional share:</strong> Gas, coal and nuclear fell from 54.64% to 38.54% of generation (−16.11 pp).</li>
+<li><strong>Renewable transition:</strong> Renewables overtook conventional generation in 2024 (42.40% vs 40.06%); the 2025 gap reached 5.65 pp.</li></ul>
+
+</td>
+</tr>
+</table>
+
 - **Conventional decline:** Non-renewables fell 44.20 TWh (−28.40%); gas accounted for 67.79% of the decline.
 - **Partial offset:** Renewable growth of 31.58 TWh offset 71.45% of the conventional decline; mixed/unclassified growth offset the remainder.
 - **Mixed/unclassified growth:** Output rose from 32.98 to 49.96 TWh; share rose from 11.58% to 17.27%. Imports drove about 86% of growth.
 
 **Annual Generation Category Contribution (%)**
 
-| Year | Renewable | Non-Renewable | Mixed/Unclassified |
-| :--- | ---: | ---: | ---: |
-| 2021 | 33.78% | 54.64% | 11.58% |
-| 2022 | 37.54% | 55.30% | 7.16% |
-| 2023 | 39.73% | 46.53% | 13.74% |
-| 2024 | 42.40% | 40.06% | 17.53% |
-| 2025 | 44.19% | 38.54% | 17.27% |
-| **Change (pp)** | **+10.41** | **−16.11** | **+5.70** |
+<table width="460">
+<thead><tr><th align="left">Year</th><th align="right">Renewable</th><th align="right">Non-Renewable</th><th align="right">Mixed/Unclassified</th></tr></thead>
+<tbody>
+<tr><td align="left">2021</td><td align="right">33.78%</td><td align="right">54.64%</td><td align="right">11.58%</td></tr>
+<tr><td align="left">2022</td><td align="right">37.54%</td><td align="right">55.30%</td><td align="right">7.16%</td></tr>
+<tr><td align="left">2023</td><td align="right">39.73%</td><td align="right">46.53%</td><td align="right">13.74%</td></tr>
+<tr><td align="left">2024</td><td align="right">42.40%</td><td align="right">40.06%</td><td align="right">17.53%</td></tr>
+<tr><td align="left">2025</td><td align="right">44.19%</td><td align="right">38.54%</td><td align="right">17.27%</td></tr>
+<tr><td align="left"><strong>Change (pp)</strong></td><td align="right"><strong>+10.41</strong></td><td align="right"><strong>−16.11</strong></td><td align="right"><strong>+5.70</strong></td></tr>
+</tbody>
+</table>
 
 **Generation Category Performance (2021–2025)**
 
-| Category | 2021 (TWh) | 2025 (TWh) | Change (TWh) | Change (%) |
-| :--- | ---: | ---: | ---: | ---: |
-| Renewable | 96.22 | 127.81 | +31.58 | +32.82% |
-| Non-Renewable | 155.66 | 111.46 | −44.20 | −28.40% |
-| Mixed/Unclassified | 32.98 | 49.96 | +16.98 | +51.48% |
-| **Total** | **284.87** | **289.23** | **+4.36** | **+1.53%** |
+<table width="540">
+<thead><tr><th align="left">Category</th><th align="right">2021<br>(TWh)</th><th align="right">2025<br>(TWh)</th><th align="right">Change<br>(TWh)</th><th align="right">Change<br>(%)</th></tr></thead>
+<tbody>
+<tr><td align="left">Renewable</td><td align="right">96.22</td><td align="right">127.81</td><td align="right">+31.58</td><td align="right">+32.82%</td></tr>
+<tr><td align="left">Non-Renewable</td><td align="right">155.66</td><td align="right">111.46</td><td align="right">−44.20</td><td align="right">−28.40%</td></tr>
+<tr><td align="left">Mixed/Unclassified</td><td align="right">32.98</td><td align="right">49.96</td><td align="right">+16.98</td><td align="right">+51.48%</td></tr>
+<tr><td align="left"><strong>Total</strong></td><td align="right"><strong>284.87</strong></td><td align="right"><strong>289.23</strong></td><td align="right"><strong>+4.36</strong></td><td align="right"><strong>+1.53%</strong></td></tr>
+</tbody>
+</table>
 
 _Supporting Analysis: SA06 – Generation Category Performance._
 
@@ -277,23 +352,39 @@ System planners and energy strategy managers should assess renewables alongside 
 
 #### Renewable Electricity Generation by Source — Growth remains concentrated in wind and solar
 
-<p align="center"><a href="assets/renewable_generation_by_source.png"><img src="assets/renewable_generation_by_source.png" alt="Renewable electricity generation by source" width="760"></a></p>
+<table width="100%">
+<tr>
+<td width="55%" valign="top">
 
-- **Concentration:** Wind supplied 386.84 TWh (68.95%) of renewables, then biomass (15.35%), solar (12.72%) and hydro (2.99%). Wind and solar supplied 81.67% combined.
-- **Wind-led expansion:** Wind supplied 23.67 TWh (74.95%) of net renewable growth. Its renewable share peaked at 72.36% in 2023, then fell to 67.17% in 2025 despite rising output.
+<a href="assets/renewable_generation_by_source.png"><img src="assets/renewable_generation_by_source.png" alt="Renewable electricity generation by source" width="460"></a>
+
+</td>
+<td width="45%" valign="top">
+
+<ul>
+<li><strong>Concentration:</strong> Wind supplied 386.84 TWh (68.95%) of renewables, then biomass (15.35%), solar (12.72%) and hydro (2.99%). Wind and solar supplied 81.67% combined.</li>
+<li><strong>Wind-led expansion:</strong> Wind supplied 23.67 TWh (74.95%) of net renewable growth. Its renewable share peaked at 72.36% in 2023, then fell to 67.17% in 2025 despite rising output.</li></ul>
+
+</td>
+</tr>
+</table>
+
 - **Solar acceleration:** Solar rose 58.25%; about two-thirds of growth occurred in 2024–2025. Its renewable share rose from 12.26% to 14.60%.
 - **Biomass variability:** Biomass fell 29.76% (2021–2023), then recovered 49.22% to 19.93 TWh in 2025. Share fell from 19.76% to 15.60%; investigate availability, maintenance and fuel supply.
 - **Hydro:** The smallest renewable source grew 3.98%, but its share fell from 3.36% to 2.63%.
 
 **Contribution to Renewable Electricity Growth (2021–2025)**
 
-| Source | Total (TWh) | Renewable share (%) | Growth (TWh) | Growth (%) | Growth share (%) |
-| :--- | ---: | ---: | ---: | ---: | ---: |
-| Wind | 386.84 | 68.95% | +23.67 | +38.07% | 74.95% |
-| Solar | 71.34 | 12.72% | +6.87 | +58.25% | 21.75% |
-| Biomass | 86.10 | 15.35% | +0.92 | +4.81% | 2.90% |
-| Hydro | 16.76 | 2.99% | +0.13 | +3.98% | 0.41% |
-| **Total** | **561.04** | **100.00%** | **+31.58** | **+32.82%** | **100.00%** |
+<table width="620">
+<thead><tr><th align="left">Source</th><th align="right">Total<br>(TWh)</th><th align="right">Renewable share<br>(%)</th><th align="right">Growth<br>(TWh)</th><th align="right">Growth<br>(%)</th><th align="right">Growth share<br>(%)</th></tr></thead>
+<tbody>
+<tr><td align="left">Wind</td><td align="right">386.84</td><td align="right">68.95%</td><td align="right">+23.67</td><td align="right">+38.07%</td><td align="right">74.95%</td></tr>
+<tr><td align="left">Solar</td><td align="right">71.34</td><td align="right">12.72%</td><td align="right">+6.87</td><td align="right">+58.25%</td><td align="right">21.75%</td></tr>
+<tr><td align="left">Biomass</td><td align="right">86.10</td><td align="right">15.35%</td><td align="right">+0.92</td><td align="right">+4.81%</td><td align="right">2.90%</td></tr>
+<tr><td align="left">Hydro</td><td align="right">16.76</td><td align="right">2.99%</td><td align="right">+0.13</td><td align="right">+3.98%</td><td align="right">0.41%</td></tr>
+<tr><td align="left"><strong>Total</strong></td><td align="right"><strong>561.04</strong></td><td align="right"><strong>100.00%</strong></td><td align="right"><strong>+31.58</strong></td><td align="right"><strong>+32.82%</strong></td><td align="right"><strong>100.00%</strong></td></tr>
+</tbody>
+</table>
 
 _Supporting Analysis: SA07 – Renewable Electricity Generation._
 
@@ -309,13 +400,16 @@ Wind and solar drove 96.69% of net renewable growth; portfolio managers should a
 
 **Average Monthly Renewable Generation by Season (2021–2025)**
 
-| Source | Winter (TWh) | Spring (TWh) | Summer (TWh) | Autumn (TWh) |
-| :--- | ---: | ---: | ---: | ---: |
-| Wind | 8.36 | 5.68 | 4.68 | 7.08 |
-| Solar | 0.42 | 1.60 | 1.88 | 0.86 |
-| Biomass | 1.57 | 1.34 | 1.34 | 1.49 |
-| Hydro | 0.40 | 0.24 | 0.17 | 0.31 |
-| **Total** | **10.75** | **8.86** | **8.06** | **9.73** |
+<table width="540">
+<thead><tr><th align="left">Source</th><th align="right">Winter<br>(TWh)</th><th align="right">Spring<br>(TWh)</th><th align="right">Summer<br>(TWh)</th><th align="right">Autumn<br>(TWh)</th></tr></thead>
+<tbody>
+<tr><td align="left">Wind</td><td align="right">8.36</td><td align="right">5.68</td><td align="right">4.68</td><td align="right">7.08</td></tr>
+<tr><td align="left">Solar</td><td align="right">0.42</td><td align="right">1.60</td><td align="right">1.88</td><td align="right">0.86</td></tr>
+<tr><td align="left">Biomass</td><td align="right">1.57</td><td align="right">1.34</td><td align="right">1.34</td><td align="right">1.49</td></tr>
+<tr><td align="left">Hydro</td><td align="right">0.40</td><td align="right">0.24</td><td align="right">0.17</td><td align="right">0.31</td></tr>
+<tr><td align="left"><strong>Total</strong></td><td align="right"><strong>10.75</strong></td><td align="right"><strong>8.86</strong></td><td align="right"><strong>8.06</strong></td><td align="right"><strong>9.73</strong></td></tr>
+</tbody>
+</table>
 
 _Supporting Analysis: SA07 – Average Monthly Renewable Generation by Season._
 
@@ -327,10 +421,23 @@ Seasonal complementarity supports diversification but cannot prove solar availab
 
 #### Electricity Generation vs Demand — Widening difference between generation and demand
 
-<p align="center"><a href="assets/generation_vs_demand.png"><img src="assets/generation_vs_demand.png" alt="Electricity generation versus national and additional transmission demand" width="760"></a></p>
+<table width="100%">
+<tr>
+<td width="55%" valign="top">
 
-- **Aligned seasonality:** Generation and national demand generally rose in winter and fell in summer, providing planning benchmarks.
-- **Additional transmission demand:** National demand totalled 1,169.78 TWh; additional transmission demand was 92.69 TWh (7.34% of transmission system demand).
+<a href="assets/generation_vs_demand.png"><img src="assets/generation_vs_demand.png" alt="Electricity generation versus national and additional transmission demand" width="460"></a>
+
+</td>
+<td width="45%" valign="top">
+
+<ul>
+<li><strong>Aligned seasonality:</strong> Generation and national demand generally rose in winter and fell in summer, providing planning benchmarks.</li>
+<li><strong>Additional transmission demand:</strong> National demand totalled 1,169.78 TWh; additional transmission demand was 92.69 TWh (7.34% of transmission system demand).</li></ul>
+
+</td>
+</tr>
+</table>
+
 - **Changing composition:** National demand fell 7.72%, but transmission system demand fell just 3.55% as additional demand rose from 11.11 to 21.07 TWh.
 - **Exceptional 2022:** Additional demand peaked at 27.13 TWh (10.42% of transmission system demand), coinciding with net exports. Investigate without assuming causation.
 - **Widening difference:** Generation minus transmission system demand rose annually from 25.45 to 39.02 TWh; monthly averages rose from 2.12 to 3.25 TWh (five-year average 2.62 TWh).
@@ -339,14 +446,17 @@ Seasonal complementarity supports diversification but cannot prove solar availab
 
 _TSD = transmission system demand._
 
-| Year | Generation | National Demand | Additional TSD | TSD | Difference |
-| :--- | ---: | ---: | ---: | ---: | ---: |
-| 2021 | 284.87 | 248.30 | 11.11 | 259.41 | 25.45 |
-| 2022 | 289.78 | 233.21 | 27.13 | 260.35 | 29.44 |
-| 2023 | 274.60 | 228.21 | 16.28 | 244.49 | 30.11 |
-| 2024 | 280.94 | 230.90 | 17.09 | 248.00 | 32.94 |
-| 2025 | 289.23 | 229.14 | 21.07 | 250.21 | 39.02 |
-| **Total** | **1,419.42** | **1,169.78** | **92.69** | **1,262.47** | **156.96** |
+<table width="620">
+<thead><tr><th align="left">Year</th><th align="right">Generation</th><th align="right">National Demand</th><th align="right">Additional TSD</th><th align="right">TSD</th><th align="right">Difference</th></tr></thead>
+<tbody>
+<tr><td align="left">2021</td><td align="right">284.87</td><td align="right">248.30</td><td align="right">11.11</td><td align="right">259.41</td><td align="right">25.45</td></tr>
+<tr><td align="left">2022</td><td align="right">289.78</td><td align="right">233.21</td><td align="right">27.13</td><td align="right">260.35</td><td align="right">29.44</td></tr>
+<tr><td align="left">2023</td><td align="right">274.60</td><td align="right">228.21</td><td align="right">16.28</td><td align="right">244.49</td><td align="right">30.11</td></tr>
+<tr><td align="left">2024</td><td align="right">280.94</td><td align="right">230.90</td><td align="right">17.09</td><td align="right">248.00</td><td align="right">32.94</td></tr>
+<tr><td align="left">2025</td><td align="right">289.23</td><td align="right">229.14</td><td align="right">21.07</td><td align="right">250.21</td><td align="right">39.02</td></tr>
+<tr><td align="left"><strong>Total</strong></td><td align="right"><strong>1,419.42</strong></td><td align="right"><strong>1,169.78</strong></td><td align="right"><strong>92.69</strong></td><td align="right"><strong>1,262.47</strong></td><td align="right"><strong>156.96</strong></td></tr>
+</tbody>
+</table>
 
 _Supporting Analysis: SA04 – Electricity Generation vs Demand._
 
@@ -354,27 +464,43 @@ Different accounting boundaries preclude treating the difference as surplus, unu
 
 #### Electricity Imports and Exports by Interconnector — Increasing but concentrated net imports
 
-<p align="center"><a href="assets/interconnector_flows.png"><img src="assets/interconnector_flows.png" alt="Electricity imports and exports by interconnector" width="700"></a></p>
+<p align="center"><a href="assets/interconnector_flows.png"><img src="assets/interconnector_flows.png" alt="Electricity imports and exports by interconnector" width="560"></a></p>
 
 Scope: Nine interconnectors; Greenlink lacked usable flow data (see caveats).
 
 #### Overall Interconnector Performance
 
-- **Net importing position:** Imports: 166.62 TWh; exports: 57.31 TWh; net imports: 109.31 TWh.
-- **Rising net imports:** Annual net imports rose 28.58%, from 24.85 to 31.95 TWh, after peaking at 33.30 TWh in 2024.
-- **2022 reversal:** Net exports reached 4.20 TWh; gross exports were 20.45 TWh (35.68% of five-year exports). This bidirectional reversal warrants commercial review of price differentials, availability and market conditions.
-- **Import recovery:** Gross imports recovered from 16.24 TWh (2022) to 43.91 TWh (2024). In 2025, imports fell 0.57%, exports rose 10.34% and net imports fell 1.35 TWh.
+<table width="100%">
+<tr>
+<td width="58%" valign="top">
 
-**Annual Interconnector Flows (2021–2025)**
+<strong>Annual Interconnector Flows (2021–2025)</strong>
 
-| Year | Gross Imports (TWh) | Gross Exports (TWh) | Net Imports (TWh) |
-| :--- | ---: | ---: | ---: |
-| 2021 | 29.27 | 4.41 | +24.85 |
-| 2022 | 16.24 | 20.45 | −4.20 |
-| 2023 | 33.54 | 10.13 | +23.41 |
-| 2024 | 43.91 | 10.61 | +33.30 |
-| 2025 | 43.66 | 11.71 | +31.95 |
-| **Total** | **166.62** | **57.31** | **+109.31** |
+<table width="465">
+<thead><tr><th align="left">Year</th><th align="right">Gross Imports<br>(TWh)</th><th align="right">Gross Exports<br>(TWh)</th><th align="right">Net Imports<br>(TWh)</th></tr></thead>
+<tbody>
+<tr><td align="left">2021</td><td align="right">29.27</td><td align="right">4.41</td><td align="right">+24.85</td></tr>
+<tr><td align="left">2022</td><td align="right">16.24</td><td align="right">20.45</td><td align="right">−4.20</td></tr>
+<tr><td align="left">2023</td><td align="right">33.54</td><td align="right">10.13</td><td align="right">+23.41</td></tr>
+<tr><td align="left">2024</td><td align="right">43.91</td><td align="right">10.61</td><td align="right">+33.30</td></tr>
+<tr><td align="left">2025</td><td align="right">43.66</td><td align="right">11.71</td><td align="right">+31.95</td></tr>
+<tr><td align="left"><strong>Total</strong></td><td align="right"><strong>166.62</strong></td><td align="right"><strong>57.31</strong></td><td align="right"><strong>+109.31</strong></td></tr>
+</tbody>
+</table>
+
+</td>
+<td width="42%" valign="top">
+
+<ul>
+<li><strong>Net importing position:</strong> Imports: 166.62 TWh; exports: 57.31 TWh; net imports: 109.31 TWh.</li>
+<li><strong>Rising net imports:</strong> Annual net imports rose 28.58%, from 24.85 to 31.95 TWh, after peaking at 33.30 TWh in 2024.</li>
+<li><strong>2022 reversal:</strong> Net exports reached 4.20 TWh; gross exports were 20.45 TWh (35.68% of five-year exports). This bidirectional reversal warrants commercial review of price differentials, availability and market conditions.</li>
+<li><strong>Import recovery:</strong> Gross imports recovered from 16.24 TWh (2022) to 43.91 TWh (2024). In 2025, imports fell 0.57%, exports rose 10.34% and net imports fell 1.35 TWh.</li></ul>
+
+</td>
+</tr>
+</table>
+
 
 _Supporting Analysis: SA08 – Annual Interconnector Flows._
 
@@ -388,18 +514,21 @@ _Supporting Analysis: SA08 – Annual Interconnector Flows._
 
 **Annual Net Electricity Flows by Interconnector (TWh)**
 
-| Interconnector | 2021 | 2022 | 2023 | 2024 | 2025 | Total |
-| :--- | ---: | ---: | ---: | ---: | ---: | ---: |
-| IFA | 9.35 | −3.01 | 5.90 | 10.11 | 10.34 | 32.69 |
-| NSL | 1.41 | 2.78 | 8.53 | 9.62 | 8.96 | 31.31 |
-| NEMO | 6.86 | 0.66 | 2.99 | 4.16 | 1.99 | 16.66 |
-| IFA2 | 4.32 | −3.88 | 3.13 | 4.15 | 5.71 | 13.44 |
-| ELECLINK | 0.01 | −3.10 | 3.84 | 5.19 | 5.89 | 11.82 |
-| BRITNED | 4.26 | 1.45 | 2.68 | 1.59 | 0.44 | 10.42 |
-| VIKING | 0.00 | 0.00 | 0.05 | 3.66 | 2.54 | 6.25 |
-| EAST_WEST | −0.50 | 0.61 | −1.68 | −2.68 | −1.68 | −5.93 |
-| MOYLE | −0.87 | 0.28 | −2.03 | −2.50 | −2.23 | −7.35 |
-| **Total** | **24.85** | **−4.20** | **23.41** | **33.30** | **31.95** | **109.31** |
+<table width="670">
+<thead><tr><th align="left">Interconnector</th><th align="right">2021</th><th align="right">2022</th><th align="right">2023</th><th align="right">2024</th><th align="right">2025</th><th align="right">Total</th></tr></thead>
+<tbody>
+<tr><td align="left">IFA</td><td align="right">9.35</td><td align="right">−3.01</td><td align="right">5.90</td><td align="right">10.11</td><td align="right">10.34</td><td align="right">32.69</td></tr>
+<tr><td align="left">NSL</td><td align="right">1.41</td><td align="right">2.78</td><td align="right">8.53</td><td align="right">9.62</td><td align="right">8.96</td><td align="right">31.31</td></tr>
+<tr><td align="left">NEMO</td><td align="right">6.86</td><td align="right">0.66</td><td align="right">2.99</td><td align="right">4.16</td><td align="right">1.99</td><td align="right">16.66</td></tr>
+<tr><td align="left">IFA2</td><td align="right">4.32</td><td align="right">−3.88</td><td align="right">3.13</td><td align="right">4.15</td><td align="right">5.71</td><td align="right">13.44</td></tr>
+<tr><td align="left">ELECLINK</td><td align="right">0.01</td><td align="right">−3.10</td><td align="right">3.84</td><td align="right">5.19</td><td align="right">5.89</td><td align="right">11.82</td></tr>
+<tr><td align="left">BRITNED</td><td align="right">4.26</td><td align="right">1.45</td><td align="right">2.68</td><td align="right">1.59</td><td align="right">0.44</td><td align="right">10.42</td></tr>
+<tr><td align="left">VIKING</td><td align="right">0.00</td><td align="right">0.00</td><td align="right">0.05</td><td align="right">3.66</td><td align="right">2.54</td><td align="right">6.25</td></tr>
+<tr><td align="left">EAST_WEST</td><td align="right">−0.50</td><td align="right">0.61</td><td align="right">−1.68</td><td align="right">−2.68</td><td align="right">−1.68</td><td align="right">−5.93</td></tr>
+<tr><td align="left">MOYLE</td><td align="right">−0.87</td><td align="right">0.28</td><td align="right">−2.03</td><td align="right">−2.50</td><td align="right">−2.23</td><td align="right">−7.35</td></tr>
+<tr><td align="left"><strong>Total</strong></td><td align="right"><strong>24.85</strong></td><td align="right"><strong>−4.20</strong></td><td align="right"><strong>23.41</strong></td><td align="right"><strong>33.30</strong></td><td align="right"><strong>31.95</strong></td><td align="right"><strong>109.31</strong></td></tr>
+</tbody>
+</table>
 
 _Supporting Analysis: SA09 – Annual Net Electricity Flows by Interconnector._
 
@@ -411,7 +540,7 @@ Commercial and operations teams should compare flows with transfer capacity, out
 
 #### Average Demand Level by Month and Hour — Persistent evening peaks and seasonal variation
 
-<p align="center"><a href="assets/demand_heatmap.png"><img src="assets/demand_heatmap.png" alt="Average demand level by month and hour" width="820"></a></p>
+<p align="center"><a href="assets/demand_heatmap.png"><img src="assets/demand_heatmap.png" alt="Average demand level by month and hour" width="650"></a></p>
 
 - **Seasonal demand:** Winter averaged 31.22 GW, 36.25% above summer (22.92 GW); January averaged 32.47 GW and August 22.77 GW.
 - **Evening peaks:** Every month peaked between 17:00 and 19:59. Overall hourly demand peaked at 32.71 GW (18:00), 62.52% above 20.13 GW (04:00).
@@ -421,12 +550,15 @@ Commercial and operations teams should compare flows with transfer capacity, out
 
 **Seasonal Electricity Demand Levels (2021–2025)**
 
-| Season | Average (GW) | Minimum (GW) | Peak (GW) | Range (GW) |
-| :--- | ---: | ---: | ---: | ---: |
-| Winter | 31.22 | 15.47 | 46.43 | 30.97 |
-| Spring | 25.94 | 12.80 | 42.48 | 29.67 |
-| Summer | 22.92 | 13.25 | 32.84 | 19.59 |
-| Autumn | 26.78 | 14.97 | 45.68 | 30.71 |
+<table width="540">
+<thead><tr><th align="left">Season</th><th align="right">Average<br>(GW)</th><th align="right">Minimum<br>(GW)</th><th align="right">Peak<br>(GW)</th><th align="right">Range<br>(GW)</th></tr></thead>
+<tbody>
+<tr><td align="left">Winter</td><td align="right">31.22</td><td align="right">15.47</td><td align="right">46.43</td><td align="right">30.97</td></tr>
+<tr><td align="left">Spring</td><td align="right">25.94</td><td align="right">12.80</td><td align="right">42.48</td><td align="right">29.67</td></tr>
+<tr><td align="left">Summer</td><td align="right">22.92</td><td align="right">13.25</td><td align="right">32.84</td><td align="right">19.59</td></tr>
+<tr><td align="left">Autumn</td><td align="right">26.78</td><td align="right">14.97</td><td align="right">45.68</td><td align="right">30.71</td></tr>
+</tbody>
+</table>
 
 _Supporting Analysis: SA10 – Seasonal Electricity Demand Levels._
 
@@ -434,18 +566,34 @@ _Minimum and peak demand are individual half-hourly observations._
 
 #### Intraday Demand Variability — Greater fluctuations during winter
 
-- **Winter variability:** Winter averaged 22.42 GW at 04:00 and 39.36 GW at 17:00: a 16.94 GW range, about 87% greater than summer's 9.08 GW.
-- **Morning rise:** Winter demand rose from 23.20 GW (05:00) to 33.12 GW (08:00), +42.73%. Operations managers should monitor availability and balancing.
-- **Evening contrast:** At 17:00, winter averaged 39.36 GW vs summer's 26.05 GW (13.32 GW difference).
+<table width="100%">
+<tr>
+<td width="58%" valign="top">
 
-**Intraday Demand Variability by Season**
+<strong>Intraday Demand Variability by Season</strong>
 
-| Season | Trough (GW) | Peak (GW) | Peak Hour | Range (GW) |
-| :--- | ---: | ---: | ---: | ---: |
-| Winter | 22.42 | 39.36 | 17:00 | 16.94 |
-| Spring | 20.49 | 31.61 | 19:00 | 11.12 |
-| Summer | 18.16 | 27.23 | 19:00 | 9.08 |
-| Autumn | 19.47 | 33.54 | 18:00 | 14.07 |
+<table width="465">
+<thead><tr><th align="left">Season</th><th align="right">Trough<br>(GW)</th><th align="right">Peak<br>(GW)</th><th align="right">Peak Hour</th><th align="right">Range<br>(GW)</th></tr></thead>
+<tbody>
+<tr><td align="left">Winter</td><td align="right">22.42</td><td align="right">39.36</td><td align="right">17:00</td><td align="right">16.94</td></tr>
+<tr><td align="left">Spring</td><td align="right">20.49</td><td align="right">31.61</td><td align="right">19:00</td><td align="right">11.12</td></tr>
+<tr><td align="left">Summer</td><td align="right">18.16</td><td align="right">27.23</td><td align="right">19:00</td><td align="right">9.08</td></tr>
+<tr><td align="left">Autumn</td><td align="right">19.47</td><td align="right">33.54</td><td align="right">18:00</td><td align="right">14.07</td></tr>
+</tbody>
+</table>
+
+</td>
+<td width="42%" valign="top">
+
+<ul>
+<li><strong>Winter variability:</strong> Winter averaged 22.42 GW at 04:00 and 39.36 GW at 17:00: a 16.94 GW range, about 87% greater than summer's 9.08 GW.</li>
+<li><strong>Morning rise:</strong> Winter demand rose from 23.20 GW (05:00) to 33.12 GW (08:00), +42.73%. Operations managers should monitor availability and balancing.</li>
+<li><strong>Evening contrast:</strong> At 17:00, winter averaged 39.36 GW vs summer's 26.05 GW (13.32 GW difference).</li></ul>
+
+</td>
+</tr>
+</table>
+
 
 _Source: Half-hourly demand records within the Demand_Levels worksheet. Values represent average hourly demand levels._
 
@@ -453,21 +601,37 @@ System and portfolio planners should combine seasonal ranges with plant data to 
 
 #### Extreme Demand Conditions — Average patterns conceal exceptional requirements
 
-- **Maximum:** 46.43 GW on 7 January 2021 at 17:00, consistent with winter evening peaks.
-- **Minimum:** 12.80 GW on 25 May 2025 at 14:30: an exceptional daytime rather than typical overnight trough.
-- **Wider demand range:** Average demand fell 7.71%, minimum 21.50% and peak just 1.10%; annual range widened 9.95%, from 30.12 to 33.12 GW.
-- **Persistent peaks:** All five annual peaks occurred on winter evenings. Peak demand fell to 44.11 GW in 2023, then recovered to 45.92 GW in 2025.
+<table width="100%">
+<tr>
+<td width="58%" valign="top">
 
-**Annual Electricity Demand Levels (2021–2025)**
+<strong>Annual Electricity Demand Levels (2021–2025)</strong>
 
-| Year | Minimum (GW) | Average (GW) | Peak (GW) | Range (GW) |
-| :--- | ---: | ---: | ---: | ---: |
-| 2021 | 16.31 | 28.35 | 46.43 | 30.12 |
-| 2022 | 14.88 | 26.62 | 46.15 | 31.27 |
-| 2023 | 13.60 | 26.05 | 44.11 | 30.51 |
-| 2024 | 15.07 | 26.29 | 45.20 | 30.13 |
-| 2025 | 12.80 | 26.16 | 45.92 | 33.12 |
-| **Overall change** | **−21.50%** | **−7.71%** | **−1.10%** | **+9.95%** |
+<table width="465">
+<thead><tr><th align="left">Year</th><th align="right">Minimum<br>(GW)</th><th align="right">Average<br>(GW)</th><th align="right">Peak<br>(GW)</th><th align="right">Range<br>(GW)</th></tr></thead>
+<tbody>
+<tr><td align="left">2021</td><td align="right">16.31</td><td align="right">28.35</td><td align="right">46.43</td><td align="right">30.12</td></tr>
+<tr><td align="left">2022</td><td align="right">14.88</td><td align="right">26.62</td><td align="right">46.15</td><td align="right">31.27</td></tr>
+<tr><td align="left">2023</td><td align="right">13.60</td><td align="right">26.05</td><td align="right">44.11</td><td align="right">30.51</td></tr>
+<tr><td align="left">2024</td><td align="right">15.07</td><td align="right">26.29</td><td align="right">45.20</td><td align="right">30.13</td></tr>
+<tr><td align="left">2025</td><td align="right">12.80</td><td align="right">26.16</td><td align="right">45.92</td><td align="right">33.12</td></tr>
+<tr><td align="left"><strong>Overall change</strong></td><td align="right"><strong>−21.50%</strong></td><td align="right"><strong>−7.71%</strong></td><td align="right"><strong>−1.10%</strong></td><td align="right"><strong>+9.95%</strong></td></tr>
+</tbody>
+</table>
+
+</td>
+<td width="42%" valign="top">
+
+<ul>
+<li><strong>Maximum:</strong> 46.43 GW on 7 January 2021 at 17:00, consistent with winter evening peaks.</li>
+<li><strong>Minimum:</strong> 12.80 GW on 25 May 2025 at 14:30: an exceptional daytime rather than typical overnight trough.</li>
+<li><strong>Wider demand range:</strong> Average demand fell 7.71%, minimum 21.50% and peak just 1.10%; annual range widened 9.95%, from 30.12 to 33.12 GW.</li>
+<li><strong>Persistent peaks:</strong> All five annual peaks occurred on winter evenings. Peak demand fell to 44.11 GW in 2023, then recovered to 45.92 GW in 2025.</li></ul>
+
+</td>
+</tr>
+</table>
+
 
 _Supporting Analysis: SA11 – Annual Electricity Demand Levels._
 
