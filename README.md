@@ -718,7 +718,7 @@ Operational and system planners should investigate balancing at peaks and trough
 <td width="50%" valign="top">
 
 <ul>
-<li><strong>Scope:</strong> Great Britain, 1 January 2021–31 December 2025; 87,648 half-hourly observations per cleaned dataset. Northern Ireland's domestic system is excluded.</li>
+<li><strong>Scope:</strong> Great Britain (England, Scotland and Wales), 1 January 2021–31 December 2025; 87,648 half-hourly observations per cleaned dataset.</li>
 <li><strong>Generation definition:</strong> Total generation includes imports and storage output; domestic generation excludes both.</li>
 <li><strong>Renewable electricity definition and validation:</strong> Reconciliation found the original renewable field inconsistent with the intended classification. The revised calculation sums wind (including embedded wind), solar, hydro and biomass, excluding imports and storage; renewable energy percentage uses total generation as denominator. The 2025 result (127.81 TWh, 44.19%) aligns with NESO's <a href="https://www.neso.energy/news/britains-energy-explained-2025-review">2025 annual review</a> (44% at published precision and more than 127 TWh).</li>
 <li><strong>Categories:</strong> Renewables = wind, solar, hydro and biomass; non-renewables = gas, coal and nuclear. Mixed/unclassified includes imports, storage, other sources and reconciliation differences; it is not wholly renewable or non-renewable.</li>
