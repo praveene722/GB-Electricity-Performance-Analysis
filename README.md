@@ -106,7 +106,7 @@ Each cleaned NESO dataset contains 87,648 half-hourly observations (2021–2025)
 <tr>
 <td width="60%" valign="middle">
 
-<a href="assets/total_generation.png"><img src="assets/total_generation.png" alt="Monthly total electricity generation" width="580"></a>
+<a href="assets/total_generation.png"><img src="assets/total_generation.png" alt="Monthly total electricity generation" width="100%"></a>
 
 </td>
 <td width="40%" valign="middle">
@@ -144,7 +144,7 @@ Each cleaned NESO dataset contains 87,648 half-hourly observations (2021–2025)
 <tr>
 <td width="60%" valign="middle">
 
-<a href="assets/renewable_generation.png"><img src="assets/renewable_generation.png" alt="Monthly renewable electricity generation" width="580"></a>
+<a href="assets/renewable_generation.png"><img src="assets/renewable_generation.png" alt="Monthly renewable electricity generation" width="100%"></a>
 
 </td>
 <td width="40%" valign="middle">
@@ -173,7 +173,7 @@ Energy strategy and system planning teams should assess diversification and flex
 <tr>
 <td width="60%" valign="middle">
 
-<a href="assets/national_demand.png"><img src="assets/national_demand.png" alt="Monthly national electricity demand" width="580"></a>
+<a href="assets/national_demand.png"><img src="assets/national_demand.png" alt="Monthly national electricity demand" width="100%"></a>
 
 </td>
 <td width="40%" valign="middle">
@@ -218,7 +218,7 @@ Relatively stable total generation concealed a substantial redistribution betwee
 <tr>
 <td width="60%" valign="middle">
 
-<a href="assets/generation_mix_by_source.png"><img src="assets/generation_mix_by_source.png" alt="Annual electricity mix by source" width="580"></a>
+<a href="assets/generation_mix_by_source.png"><img src="assets/generation_mix_by_source.png" alt="Annual electricity mix by source" width="100%"></a>
 
 </td>
 <td width="40%" valign="middle">
@@ -266,7 +266,7 @@ Total generation increased by only 4.36 TWh. The expansion of renewables and imp
 <tr>
 <td width="60%" valign="middle">
 
-<a href="assets/generation_mix_by_category.png"><img src="assets/generation_mix_by_category.png" alt="Annual electricity mix by generation category" width="580"></a>
+<a href="assets/generation_mix_by_category.png"><img src="assets/generation_mix_by_category.png" alt="Annual electricity mix by generation category" width="100%"></a>
 
 </td>
 <td width="40%" valign="middle">
@@ -313,7 +313,7 @@ System planners and energy strategy managers should assess renewables alongside 
 <tr>
 <td width="60%" valign="middle">
 
-<a href="assets/renewable_generation_by_source.png"><img src="assets/renewable_generation_by_source.png" alt="Renewable electricity generation by source" width="580"></a>
+<a href="assets/renewable_generation_by_source.png"><img src="assets/renewable_generation_by_source.png" alt="Renewable electricity generation by source" width="100%"></a>
 
 </td>
 <td width="40%" valign="middle">
@@ -391,7 +391,7 @@ Seasonal complementarity supports diversification but cannot prove solar availab
 <tr>
 <td width="60%" valign="middle">
 
-<a href="assets/generation_vs_demand.png"><img src="assets/generation_vs_demand.png" alt="Electricity generation versus national and additional transmission demand" width="580"></a>
+<a href="assets/generation_vs_demand.png"><img src="assets/generation_vs_demand.png" alt="Electricity generation versus national and additional transmission demand" width="100%"></a>
 
 </td>
 <td width="40%" valign="middle">
@@ -436,7 +436,7 @@ Different accounting boundaries preclude treating the difference as surplus, unu
 <tr>
 <td width="50%" valign="middle">
 
-<a href="assets/interconnector_flows.png"><img src="assets/interconnector_flows.png" alt="Electricity imports and exports by interconnector" width="420"></a>
+<a href="assets/interconnector_flows.png"><img src="assets/interconnector_flows.png" alt="Electricity imports and exports by interconnector" width="100%"></a>
 
 </td>
 <td width="50%" valign="middle">
@@ -517,7 +517,7 @@ Commercial and operations teams should compare flows with transfer capacity, out
 <tr>
 <td width="50%" valign="middle">
 
-<a href="assets/demand_heatmap.png"><img src="assets/demand_heatmap.png" alt="Average demand level by month and hour" width="420"></a>
+<a href="assets/demand_heatmap.png"><img src="assets/demand_heatmap.png" alt="Average demand level by month and hour" width="100%"></a>
 
 </td>
 <td width="50%" valign="middle">
