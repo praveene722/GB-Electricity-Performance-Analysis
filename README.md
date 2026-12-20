@@ -204,7 +204,7 @@ Monthly output ranged from 20.23 TWh (June 2023) to 28.46 TWh (January 2025).
 <td width="48%" valign="top">
 
 <ul>
-<li><strong>Persistent peaks:</strong> Peak demand level declined by just 1.10% (46.43 to 45.92 GW), despite a 7.71% decline in annual demand level. The System Planning Team should not equate lower annual consumption with lower peak capacity needs.</li>
+<li><strong>Persistent peaks:</strong> Peak demand level declined by just 1.10% (46.43 to 45.92 GW), despite a 7.72% decline in annual national demand (TWh). The System Planning Team should not equate lower annual consumption with lower peak capacity needs.</li>
 </ul>
 
 </td>
