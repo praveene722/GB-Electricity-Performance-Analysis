@@ -245,7 +245,7 @@ Monthly output ranged from 20.23 TWh (June 2023) to 28.46 TWh (January 2025).
 
 <ul>
 <li><strong>Wind overtakes gas:</strong> Wind grew annually from 62.17 to 85.85 TWh (+38.07%), overtaking gas in 2024 and reaching 29.68% of generation in 2025.</li>
-<li><strong>Declining nuclear and coal generation:</strong> Nuclear output fell 21.34%; coal fell from 4.97 TWh to effectively zero after Britain’s last coal-fired station, Ratcliffe-on-Soar, closed on 30 September 2024. Their combined share fell from 16.99% to 11.81% (<a href="https://assets.publishing.service.gov.uk/media/69cd13235cf899414a0bc616/Energy_Trends_March_2026.pdf#page=5">DESNZ, Energy Trends, March 2026</a>).</li>
+<li><strong>Declining nuclear and coal generation:</strong> Nuclear output fell 21.34%; coal fell from 4.97 TWh to effectively zero after Britain’s last coal-fired station, Ratcliffe-on-Soar, closed on 30 September 2024. Their combined share fell from 16.99% to 11.81% (DESNZ, Energy Trends, March 2026).</li>
 <li><strong>Import growth:</strong> Imports rose 49.88% and their share increased from 10.30% to 15.21%, overtaking nuclear in 2024.</li>
 </ul>
 
@@ -257,7 +257,7 @@ Monthly output ranged from 20.23 TWh (June 2023) to 28.46 TWh (January 2025).
 <li><strong>Solar growth:</strong> Solar grew fastest (+58.25%), but wind contributed the largest absolute increase. The Asset Manager should consider growth rates alongside volumes.</li>
 </ul>
 
-_Coal rounds to 0.00 TWh in 2025 (−100.00%); the residual 123 MWh does not establish continued coal-fired operation. [NESO’s 2025 review](https://www.neso.energy/news/britains-energy-explained-2025-review) describes 2025 as the first full calendar year without coal generation._
+_Coal rounds to 0.00 TWh in 2025 (−100.00%); the residual 123 MWh does not establish continued coal-fired operation. NESO’s 2025 review describes 2025 as the first full calendar year without coal generation._
 
 Renewable and import growth largely offset conventional declines, limiting total growth to 4.36 TWh.
 
@@ -668,19 +668,19 @@ The System Operations Team should test embedded solar, weather and calendar effe
 <td width="50%" valign="top">
 
 <ul>
-<li><strong>Executive Team:</strong> Which renewable targets, budgets, return requirements and dependency/risk thresholds apply?</li>
-<li><strong>Strategy Manager:</strong> What demand, generation, retirement, interconnector development and cost projections are available?</li>
-<li><strong>Sustainability Manager:</strong> Which renewable targets and emissions metrics define progress?</li>
-<li><strong>System Planning Team:</strong> Which adequacy, reserve and flexibility standards apply, and what dependable supply and flexibility data are available?</li>
+<li><strong>Executive Team:</strong> What renewable targets, budgets and return requirements apply, and what level of import dependence is acceptable?</li>
+<li><strong>Strategy Manager:</strong> What are the future demand, generation and cost projections, including planned plant closures and new interconnectors?</li>
+<li><strong>Sustainability Manager:</strong> Which renewable electricity and emissions targets should progress be measured against?</li>
+<li><strong>System Planning Team:</strong> What capacity, reserve and flexibility requirements apply, and how much dependable supply is available?</li>
 </ul>
 
 </td>
 <td width="50%" valign="top">
 
 <ul>
-<li><strong>Asset Manager and Operations Manager:</strong> Are plant output, capacity, maintenance, outage, fuel and curtailment data available? Which benchmarks distinguish structural and temporary changes?</li>
-<li><strong>System Operations Team and Demand Forecasting Team:</strong> Are half-hourly balancing, forecast error, availability and demand-response data available? Which seasonal monitoring thresholds apply?</li>
-<li><strong>Interconnector Commercial Team and Interconnector Operations Team:</strong> Are capacity, outage, price differential and allocation data available? Which commercial and operational benchmarks apply?</li>
+<li><strong>Asset Manager and Operations Manager:</strong> Can we access plant output, capacity, maintenance, outage, fuel and curtailment records to distinguish temporary issues from structural changes?</li>
+<li><strong>System Operations Team and Demand Forecasting Team:</strong> What half-hourly balancing, forecast error, generation availability and demand-response data are available, and what seasonal thresholds require action?</li>
+<li><strong>Interconnector Commercial Team and Interconnector Operations Team:</strong> Are capacity, outage, cross-border price and allocation data available to explain flow changes, and how is performance measured?</li>
 </ul>
 
 </td>
@@ -696,19 +696,19 @@ The System Operations Team should test embedded solar, weather and calendar effe
 
 <ul>
 <li><strong>Scope:</strong> Great Britain (England, Scotland and Wales), 1 January 2021–31 December 2025; 87,648 half-hourly observations per cleaned dataset.</li>
-<li><strong>Generation definition:</strong> The <a href="https://www.neso.energy/data-portal/historic-generation-mix/historic_gb_generation_mix">NESO generation mix</a> includes imports and storage output; domestic generation excludes both.</li>
-<li><strong>Renewable electricity definition and validation:</strong> Reconciliation identified inconsistent renewable classification. The revised calculation sums wind (including embedded wind), solar, hydro and biomass, excluding imports and storage. Renewable percentage uses total generation. The 2025 result (127.81 TWh, 44.19%) aligns with NESO’s <a href="https://www.neso.energy/news/britains-energy-explained-2025-review">2025 annual review</a> (over 127 TWh, 44% at published precision).</li>
+<li><strong>Generation definition:</strong> The NESO generation mix includes imports and storage output; domestic generation excludes both.</li>
+<li><strong>Renewable electricity definition and validation:</strong> Reconciliation identified inconsistent renewable classification. The revised calculation sums wind (including embedded wind), solar, hydro and biomass, excluding imports and storage. Renewable percentage uses total generation. The 2025 result (127.81 TWh, 44.19%) aligns with NESO’s 2025 annual review (over 127 TWh, 44% at published precision).</li>
 <li><strong>Categories:</strong> Renewables include wind, solar, hydro and biomass; non-renewables include gas, coal and nuclear. Mixed/unclassified includes imports, storage, other sources and reconciliation differences; it is not a purely renewable or non-renewable category.</li>
-<li><strong>National demand and additional transmission demand:</strong> National demand excludes station consumption, pumped-storage pumping and exports, and does not fully capture embedded generation meeting demand directly. Additional transmission demand is TSD minus national demand, covering these three excluded components (<a href="https://www.neso.energy/document/380351/download#page=46">NESO demand definitions</a>).</li>
+<li><strong>National demand and additional transmission demand:</strong> National demand excludes station consumption, pumped-storage pumping and exports, and does not fully capture embedded generation meeting demand directly. Additional transmission demand is TSD minus national demand, covering these three excluded components (NESO demand definitions).</li>
 <li><strong>Comparability:</strong> Different accounting boundaries prevent interpreting generation–demand differences as surplus, unmet demand, capacity or reliability. Reconciliation requires consistent treatment of embedded generation, imports, exports and storage.</li>
-<li><strong>Interconnector scope:</strong> Greenlink is excluded: project data contain zeros in 2021–2022 and missing values in 2023–2025, despite <a href="https://www.ofgem.gov.uk/consultation/post-construction-review-greenlink-interconnector-ireland">commercial operations beginning in January 2025</a>. All flow totals, rankings and shares cover the other nine links only.</li>
+<li><strong>Interconnector scope:</strong> Greenlink is excluded: project data contain zeros in 2021–2022 and missing values in 2023–2025, despite commercial operations beginning in January 2025 (Ofgem). All flow totals, rankings and shares cover the other nine links only.</li>
 </ul>
 
 </td>
 <td width="50%" valign="top">
 
 <ul>
-<li><strong>Interconnector comparability:</strong> <a href="https://www.nationalgrid.com/national-grid-powers-worlds-longest-subsea-interconnector-between-uk-and-norway">NSL</a> (Oct 2021), <a href="https://www.getlinkgroup.com/en/our-group/eleclink/">ElecLink</a> (May 2022) and <a href="https://www.nationalgrid.com/national-grid-announces-commercial-operations-viking-link-worlds-longest-land-and-subsea">Viking Link</a> (Dec 2023) began operations within the study period; partial years are not comparable with full operational years.</li>
+<li><strong>Interconnector comparability:</strong> NSL (Oct 2021), ElecLink (May 2022) and Viking Link (Dec 2023) began operations within the study period (National Grid and Getlink); partial years are not directly comparable with full operational years.</li>
 <li><strong>Interconnector measures:</strong> Generation imports are positive net imports; demand data show directional flows. Net contribution uses aggregate net imports, reduced by net exports. Energy flows cannot establish utilisation, efficiency, profitability or dependable capacity.</li>
 <li><strong>Units:</strong> Half-hourly MW × 0.5 = MWh; total MWh ÷ 1,000,000 = TWh. Demand levels use GW; shares use aggregated volumes rather than averaged percentages.</li>
 <li><strong>Time:</strong> Winter Dec–Feb; spring Mar–May; summer Jun–Aug; autumn Sep–Nov. Hourly demand uses GMT/BST. Monthly energy varies with month length.</li>
