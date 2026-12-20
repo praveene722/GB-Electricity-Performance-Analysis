@@ -47,9 +47,9 @@ This analysis uses NESO half-hourly data (2021–2025) to help the Executive Tea
 ## North Star Metrics
 
 
-- **Generation (TWh):** Electricity across the NESO generation mix, including imports and storage output; not domestic production alone.
+- **Generation (TWh):** Electricity across the NESO generation mix, including imports and storage output.
 - **Renewable Electricity (TWh):** Electricity from wind, solar, hydro and biomass.
-- **National Demand (TWh):** National electricity demand met through the transmission network, excluding the additional demand components defined in the caveats.
+- **National Demand (TWh):** National electricity demand met through the transmission network.
 
 ## Executive Summary
 
@@ -57,11 +57,12 @@ Between 2021 and 2025, Great Britain recorded 1,419.42 TWh of total generation, 
 
 ### Key Findings
 
-- **Domestic generation weakened:** Total generation rose 1.53%; domestic generation fell 3.86% and imports in the mix rose 49.88%.
+- **Domestic generation weakened:** Total generation rose 1.53%; domestic generation declined by 3.86% and imports in the mix rose 49.88%.
 - **Renewables reshaped the mix:** Renewable output rose 32.82%; share grew from 33.78% to 44.19%. Renewables surpassed conventional generation in 2024 as wind overtook gas.
 - **Concentrated growth:** Wind and solar drove 96.69% of renewable growth; solar offset about 40% of the seasonal wind reduction in energy terms.
+- **National demand contracted and stabilised:** Annual national demand declined by 7.72% between 2021 and 2025, from 248.30 to 229.14 TWh. Demand remained close to its 2023 low, indicating stabilisation rather than a sustained recovery.
 - **Import concentration:** IFA and NSL accounted for 58.55% of aggregate net imports; 2022 was the only net-exporting year.
-- **Peaks persisted:** Annual demand fell 7.72%, peak demand just 1.10%; the annual demand range widened 9.95%.
+- **Peaks persisted:** Average demand level declined by 7.71%, but peak demand level declined by just 1.10%; the annual demand level range widened 9.95%.
 
 ### Key Recommendations
 
@@ -113,7 +114,7 @@ _Changes use unrounded workbook values. Figures are rounded; pp denotes percenta
 <td width="40%" valign="middle">
 
 <ul>
-<li><strong>Contraction and recovery:</strong> Generation fell 5.24% to 274.60 TWh in 2023, then recovered 5.33% to 289.23 TWh in 2025, just below its 2022 peak.</li>
+<li><strong>Contraction and recovery:</strong> Generation declined by 5.24% to 274.60 TWh in 2023, then recovered 5.33% to 289.23 TWh in 2025, just below its 2022 peak.</li>
 <li><strong>Seasonality and extremes:</strong> January averaged 27.51 TWh, 29.18% above June (21.30 TWh).</li>
 </ul>
 
@@ -134,7 +135,7 @@ Monthly output ranged from 20.23 TWh (June 2023) to 28.46 TWh (January 2025).
 <td width="54%" valign="top">
 
 <ul>
-<li><strong>Domestic decline:</strong> Despite 1.53% total growth, domestic generation fell 3.86% and imports rose 49.88%. Domestic share fell from 89.06% to 84.34%, so the Executive Team should distinguish supply recovery from domestic production.</li>
+<li><strong>Domestic decline:</strong> Despite 1.53% total growth, domestic generation declined by 3.86% and imports rose 49.88%. Domestic share fell from 89.06% to 84.34%, so the Executive Team should distinguish supply recovery from domestic production.</li>
 </ul>
 
 </td>
@@ -161,7 +162,7 @@ Monthly output ranged from 20.23 TWh (June 2023) to 28.46 TWh (January 2025).
 </table>
 
 <ul>
-<li><strong>Uneven growth:</strong> Renewables grew only 0.29% in 2023, yet their share rose 2.19 pp as total generation fell 5.24%. The Sustainability Manager should track volumes alongside shares.</li>
+<li><strong>Uneven growth:</strong> Renewables grew only 0.29% in 2023, yet their share rose 2.19 pp as total generation declined by 5.24%. The Sustainability Manager should track volumes alongside shares.</li>
 </ul>
 
 <ul>
@@ -181,7 +182,7 @@ Monthly output ranged from 20.23 TWh (June 2023) to 28.46 TWh (January 2025).
 <td width="40%" valign="middle">
 
 <ul>
-<li><strong>Contraction and stabilisation:</strong> Demand fell 8.09% from 248.30 TWh in 2021 to 228.21 TWh in 2023. By 2025, it remained 7.72% below 2021 and just 0.41% above 2023, indicating stabilisation rather than sustained recovery.</li>
+<li><strong>Contraction and stabilisation:</strong> Demand declined by 8.09% from 248.30 TWh in 2021 to 228.21 TWh in 2023. By 2025, it remained 7.72% below 2021 and just 0.41% above 2023, indicating stabilisation rather than sustained recovery.</li>
 </ul>
 
 </td>
@@ -203,7 +204,7 @@ Monthly output ranged from 20.23 TWh (June 2023) to 28.46 TWh (January 2025).
 <td width="48%" valign="top">
 
 <ul>
-<li><strong>Persistent peaks:</strong> Peak demand fell just 1.10% (46.43 to 45.92 GW), despite a 7.72% decline in annual demand. The System Planning Team should not equate lower annual consumption with lower peak capacity needs.</li>
+<li><strong>Persistent peaks:</strong> Peak demand level declined by just 1.10% (46.43 to 45.92 GW), despite a 7.71% decline in annual demand level. The System Planning Team should not equate lower annual consumption with lower peak capacity needs.</li>
 </ul>
 
 </td>
@@ -245,7 +246,7 @@ Monthly output ranged from 20.23 TWh (June 2023) to 28.46 TWh (January 2025).
 
 <ul>
 <li><strong>Wind overtakes gas:</strong> Wind grew annually from 62.17 to 85.85 TWh (+38.07%), overtaking gas in 2024 and reaching 29.68% of generation in 2025.</li>
-<li><strong>Declining nuclear and coal generation:</strong> Nuclear output fell 21.34%; coal fell from 4.97 TWh to effectively zero after Britain’s last coal-fired station, Ratcliffe-on-Soar, closed on 30 September 2024. Their combined share fell from 16.99% to 11.81% (DESNZ, Energy Trends, March 2026).</li>
+<li><strong>Declining nuclear and coal generation:</strong> Nuclear output declined by 21.34%; coal fell from 4.97 TWh to effectively zero after Britain’s last coal-fired station, Ratcliffe-on-Soar, closed on 30 September 2024. Their combined share fell from 16.99% to 11.81%.</li>
 <li><strong>Import growth:</strong> Imports rose 49.88% and their share increased from 10.30% to 15.21%, overtaking nuclear in 2024.</li>
 </ul>
 
@@ -281,7 +282,7 @@ Renewable and import growth largely offset conventional declines, limiting total
 </tr>
 </table>
 
-- **Conventional decline:** Non-renewables fell 44.20 TWh (−28.40%), with gas accounting for 67.79% of the decline.
+- **Conventional decline:** Non-renewables declined by 44.20 TWh (−28.40%), with gas accounting for 67.79% of the decline.
 
 <table width="100%">
 <tr>
@@ -350,8 +351,8 @@ Wind’s renewable share peaked at 72.36% in 2023 before falling to 67.17% in 20
 </table>
 
 <ul>
-<li><strong>Biomass variability:</strong> Biomass fell 29.76% in 2021–2023, then recovered 49.22% to 19.93 TWh in 2025. Its renewable share nevertheless fell from 19.76% to 15.60%.</li>
-<li><strong>Hydro:</strong> Hydro remained the smallest renewable source. Output grew 3.98%, but share fell from 3.36% to 2.63% as renewables expanded faster overall.</li>
+<li><strong>Biomass variability:</strong> Biomass declined by 29.76% in 2021–2023, then recovered 49.22% to 19.93 TWh in 2025. Its renewable share nevertheless fell from 19.76% to 15.60%.</li>
+<li><strong>Hydro:</strong> Hydro remained the smallest renewable source. Output grew by 3.98%, but share fell from 3.36% to 2.63% as renewables expanded faster overall.</li>
 </ul>
 
 Wind and solar drove 96.69% of renewable growth, highlighting concentration for the Sustainability Manager and Asset Manager.
@@ -401,7 +402,7 @@ The System Planning Team should test renewable complementarity using half-hourly
 <td width="40%" valign="middle">
 
 <ul>
-<li><strong>Aligned seasonality:</strong> Generation and national demand generally rose in winter and fell in summer; monthly alignment does not establish half-hourly adequacy.</li>
+<li><strong>Aligned seasonality:</strong> Generation and national demand generally rose in winter and declined in summer; monthly alignment does not establish half-hourly adequacy.</li>
 <li><strong>Additional transmission demand:</strong> Additional transmission demand totalled 92.69 TWh, representing 7.34% of transmission system demand.</li>
 </ul>
 
@@ -421,7 +422,7 @@ The System Planning Team should test renewable complementarity using half-hourly
 <td width="40%" valign="top">
 
 <ul>
-<li><strong>Changing composition:</strong> National demand fell 7.72%, while transmission system demand fell 3.55% as additional demand rose from 11.11 to 21.07 TWh.</li>
+<li><strong>Changing composition:</strong> National demand declined by 7.72%, while transmission system demand declined by 3.55% as additional demand rose from 11.11 to 21.07 TWh.</li>
 <li><strong>Exceptional 2022:</strong> Additional demand peaked at 27.13 TWh (10.42% of TSD), coinciding with net exports. Separate exports, station load and pumped-storage pumping before attributing the increase.</li>
 </ul>
 
@@ -480,7 +481,7 @@ _Scope: Nine interconnectors; Greenlink lacked usable flow data (see caveats)._
 </table>
 
 <ul>
-<li><strong>Import recovery:</strong> Gross imports recovered from 16.24 TWh (2022) to 43.91 TWh (2024). In 2025, imports fell 0.57%, exports rose 10.34% and net imports fell 1.35 TWh.</li>
+<li><strong>Import recovery:</strong> Gross imports recovered from 16.24 TWh (2022) to 43.91 TWh (2024). In 2025, imports declined by 0.57%, exports rose 10.34% and net imports declined by 1.35 TWh.</li>
 </ul>
 
 #### Individual Interconnector Performance
@@ -506,7 +507,7 @@ _Scope: Nine interconnectors; Greenlink lacked usable flow data (see caveats)._
 </table>
 
 <ul>
-<li><strong>NEMO and BRITNED:</strong> NEMO net imports fell from 6.86 to 1.99 TWh; BRITNED fell 89.66%, from 4.26 to 0.44 TWh.</li>
+<li><strong>NEMO and BRITNED:</strong> NEMO net imports fell from 6.86 to 1.99 TWh; BRITNED declined by 89.66%, from 4.26 to 0.44 TWh.</li>
 <li><strong>Net exporters:</strong> Only MOYLE and EAST_WEST were five-year net exporters (13.28 TWh combined). Both temporarily became net importers in 2022.</li>
 </ul>
 
@@ -604,7 +605,7 @@ The System Planning Team and Asset Manager need consecutive half-hourly records 
 <ul>
 <li><strong>Maximum:</strong> The peak of 46.43 GW occurred on 7 January 2021 at 17:00, consistent with winter evening peaks.</li>
 <li><strong>Minimum:</strong> The minimum of 12.80 GW occurred on 25 May 2025 at 14:30, rather than during a typical overnight trough.</li>
-<li><strong>Wider demand range:</strong> Average demand fell 7.71%, the minimum 21.50% and the peak just 1.10%. The annual range widened 9.95% (30.12 to 33.12 GW), highlighting balancing needs at both extremes.</li>
+<li><strong>Wider demand range:</strong> Average demand declined by 7.71%, the minimum 21.50% and the peak just 1.10%. The annual range widened 9.95% (30.12 to 33.12 GW), highlighting balancing needs at both extremes.</li>
 </ul>
 
 </td>
@@ -699,7 +700,7 @@ The System Operations Team should test embedded solar, weather and calendar effe
 <li><strong>Generation definition:</strong> The NESO generation mix includes imports and storage output; domestic generation excludes both.</li>
 <li><strong>Renewable electricity definition and validation:</strong> Reconciliation identified inconsistent renewable classification. The revised calculation sums wind (including embedded wind), solar, hydro and biomass, excluding imports and storage. Renewable percentage uses total generation. The 2025 result (127.81 TWh, 44.19%) aligns with NESO’s 2025 annual review (over 127 TWh, 44% at published precision).</li>
 <li><strong>Categories:</strong> Renewables include wind, solar, hydro and biomass; non-renewables include gas, coal and nuclear. Mixed/unclassified includes imports, storage, other sources and reconciliation differences; it is not a purely renewable or non-renewable category.</li>
-<li><strong>National demand and additional transmission demand:</strong> National demand excludes station consumption, pumped-storage pumping and exports, and does not fully capture embedded generation meeting demand directly. Additional transmission demand is TSD minus national demand, covering these three excluded components (NESO demand definitions).</li>
+<li><strong>National demand and additional transmission demand:</strong> National demand excludes station consumption, pumped-storage pumping and exports, and does not fully capture embedded generation meeting demand directly. Additional transmission demand is transmission system demand minus national demand, covering these three excluded components (NESO demand definitions).</li>
 <li><strong>Comparability:</strong> Different accounting boundaries prevent interpreting generation–demand differences as surplus, unmet demand, capacity or reliability. Reconciliation requires consistent treatment of embedded generation, imports, exports and storage.</li>
 <li><strong>Interconnector scope:</strong> Greenlink is excluded: project data contain zeros in 2021–2022 and missing values in 2023–2025, despite commercial operations beginning in January 2025 (Ofgem). All flow totals, rankings and shares cover the other nine links only.</li>
 </ul>
