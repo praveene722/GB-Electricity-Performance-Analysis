@@ -226,7 +226,7 @@ Monthly output ranged from 20.23 TWh (June 2023) to 28.46 TWh (January 2025).
 <td width="40%" valign="middle">
 
 <ul>
-<li><strong>Leading sources:</strong> Gas (32.07%), wind (27.25%) and nuclear (14.02%) supplied 73.34% of five-year generation.</li>
+<li><strong>Leading sources:</strong> Gas (32.07%), wind (27.25%) and nuclear (14.02%) supplied 73.34% of the five-year generation.</li>
 <li><strong>Gas decline:</strong> Gas fell from 111.25 TWh in 2022 to 72.62 TWh in 2024. Despite a 6.46% recovery in 2025, output remained 27.94% below 2021 and share fell from 37.66% to 26.73%.</li>
 </ul>
 
@@ -624,40 +624,40 @@ The System Operations Team should test embedded solar, weather and calendar effe
 
 ### 1. Distinguish domestic generation performance from overall supply growth
 
-- Executive Team: monitor domestic generation and import contribution quarterly, benchmarking domestic share against 2021 (89.06%) and 2025 (84.34%).
-- Strategy Manager: test 10%, 20% and 30% reductions in 2025 gross imports (scenarios, not forecasts), assessing replacement energy and half-hourly adequacy separately.
+- Executive Team: Monitor domestic generation and import contribution quarterly, benchmarking domestic share against 2021 (89.06%) and 2025 (84.34%).
+- Strategy Manager: Test 10%, 20% and 30% reductions in 2025 gross imports (scenarios, not forecasts), assessing replacement energy and half-hourly adequacy separately.
 
 ### 2. Evaluate solar expansion as a complement to wind generation
 
-- Strategy Manager: assess solar’s potential to complement June–August wind output using half-hourly demand overlap and development constraints.
-- Asset Manager: compare wind/solar mixes using half-hourly output, capacity and development costs to assess variability.
-- Sustainability Manager: track renewable volumes and shares against 2025 and monitor the 2.69 TWh/month winter–summer gap.
+- Strategy Manager: Assess solar’s potential to complement June–August wind output using half-hourly demand overlap and development constraints.
+- Asset Manager: Compare wind/solar mixes using half-hourly output, capacity and development costs to assess variability.
+- Sustainability Manager: Track renewable volumes and shares against 2025 and monitor the 2.69 TWh/month winter–summer gap.
 
 ### 3. Investigate persistent peak demand before revising capacity requirements
 
-- System Planning Team: retain 46.43 GW as a historical stress-test benchmark alongside updated forecasts.
+- System Planning Team: Retain 46.43 GW as a historical stress-test benchmark alongside updated forecasts.
 - Assess December–February supply adequacy (16:00–20:00) and flexibility using half-hourly demand, renewable and conventional generation availability, interconnectors, storage and demand-side response.
 - Avoid proportionate capacity cuts based solely on annual demand.
 
 ### 4. Investigate the contrasting performance of gas, nuclear and biomass generation
 
-- Operations Manager: investigate the 2022–2024 gas decline using dispatch, maintenance, availability and capacity data.
+- Operations Manager: Investigate the 2022–2024 gas decline using dispatch, maintenance, availability and capacity data.
 - Compare nuclear output against retirements and planned/unplanned outages.
 - Investigate biomass contraction and recovery using plant output, fuel availability and operating records.
-- Asset Manager: distinguish structural changes from temporary fluctuations to guide maintenance and investment decisions.
+- Asset Manager: Distinguish structural changes from temporary fluctuations to guide maintenance and investment decisions.
 
 ### 5. Assess exposure to major interconnectors and changing flow patterns
 
-- System Planning Team: test individual and simultaneous IFA/NSL outages during winter evening peaks to estimate replacement supply needs.
+- System Planning Team: Test individual and simultaneous IFA/NSL outages during winter evening peaks to estimate replacement supply needs.
 - Interconnector Commercial Team and Interconnector Operations Team: investigate NEMO/BRITNED declines and the 2022 reversal using price differentials, capacity, availability, allocation and commissioning dates.
 
 - Review rolling 12-month gross imports, exports and net flows after each link’s first full year, comparing capacity, outages and market conditions.
 
 ### 6. Introduce season-specific operational planning windows
 
-- System Operations Team: monitor winter peaks (16:00–19:00) and summer peaks (18:00–20:00), drawing on Demand Forecasting Team updates.
+- System Operations Team: Monitor winter peaks (16:00–19:00) and summer peaks (18:00–20:00), drawing on Demand Forecasting Team updates.
 - Quantify winter morning ramping (05:00–08:00) using consecutive half-hourly data.
-- Operations Manager: review generation availability and coordinate planned maintenance with the System Operations Team before winter peaks.
+- Operations Manager: Review generation availability and coordinate planned maintenance with the System Operations Team before winter peaks.
 - Investigate the 12.80 GW daytime minimum against embedded solar, weather and calendar effects to identify low-demand balancing needs.
 
 ## Clarifying Questions, Assumptions and Caveats
