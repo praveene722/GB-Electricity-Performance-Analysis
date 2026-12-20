@@ -649,7 +649,7 @@ The System Operations Team should test embedded solar, weather and calendar effe
 ### 5. Assess exposure to major interconnectors and changing flow patterns
 
 - System Planning Team: Test individual and simultaneous IFA/NSL outages during winter evening peaks to estimate replacement supply needs.
-- Interconnector Commercial Team and Interconnector Operations Team: investigate NEMO/BRITNED declines and the 2022 reversal using price differentials, capacity, availability, allocation and commissioning dates.
+- Interconnector Commercial Team and Interconnector Operations Team: Investigate NEMO/BRITNED declines and the 2022 reversal using price differentials, capacity, availability, allocation and commissioning dates.
 
 - Review rolling 12-month gross imports, exports and net flows after each link’s first full year, comparing capacity, outages and market conditions.
 
