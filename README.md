@@ -48,7 +48,7 @@ This analysis uses NESO half-hourly data (2021–2025) to help the Executive Tea
 
 
 - **Generation (TWh):** Electricity across the NESO generation mix, including imports and storage output.
-- **Renewable Electricity (TWh):** Electricity generated from renewable sources such as from wind, solar, hydro and biomass.
+- **Renewable Electricity (TWh):** Electricity generated from renewable sources such as wind, solar, hydro and biomass.
 - **National Demand (TWh):** National electricity demand met through the transmission network.
 
 ## Executive Summary
