@@ -26,7 +26,7 @@
 
 ## Project Background
 
-This analysis uses NESO half-hourly data (2021–2025) to help the Executive Team and stakeholders in strategy, sustainability and operations assess Great Britain's electricity supply, generation mix and demand.
+This independent analysis uses NESO half-hourly data (2021–2025) to help the Executive Team and stakeholders in strategy, sustainability and operations assess Great Britain's electricity supply, generation mix and demand.
 
 ### Business Objectives
 
@@ -53,7 +53,7 @@ This analysis uses NESO half-hourly data (2021–2025) to help the Executive Tea
 
 ## Executive Summary
 
-Generation totalled 1,419.42 TWh, renewable electricity 561.04 TWh (39.53%) and national demand 1,169.78 TWh. The supply mix changed substantially despite modest overall generation growth.
+Between 2021 and 2025, Great Britain recorded 1,419.42 TWh of total generation, of which 561.04 TWh (39.53%) came from renewable sources. National electricity demand totalled 1,169.78 TWh over the same period. Despite relatively stable annual generation, the generation mix shifted towards renewables and imports, while declining annual demand was accompanied by persistent evening peaks. These trends highlight changing supply dependencies and the continued importance of system flexibility.
 
 ### Key Findings
 
@@ -65,18 +65,18 @@ Generation totalled 1,419.42 TWh, renewable electricity 561.04 TWh (39.53%) and 
 
 ### Key Recommendations
 
-- **Domestic generation:** Monitor domestic output separately from imports and storage.
-- **Renewable diversification:** Assess additional solar to complement weaker summer wind.
-- **Capacity planning:** Retain historical peak demand benchmarks despite falling annual demand.
-- **Generation portfolio:** Assess gas and nuclear declines and biomass variability.
-- **Interconnector resilience:** Stress-test IFA/NSL outages during winter peaks.
-- **Operational planning:** Plan for winter evening peaks, morning increases and seasonal troughs.
+- **Domestic generation — Executive Team and Strategy Manager:** Track domestic output and import contribution quarterly, and test reduced-import scenarios to assess replacement energy and supply adequacy.
+- **Renewable diversification — Sustainability Manager and Strategy Manager:** Assess how additional solar could complement lower summer wind output using half-hourly generation and demand profiles. Track renewable volumes alongside percentage shares.
+- **Capacity planning — System Planning Team:** Retain the historical 46.43 GW peak as a stress-test benchmark and assess flexible generation, storage and demand-side response before revising capacity requirements.
+- **Generation portfolio — Asset Manager and Operations Manager:** Investigate gas and nuclear declines and biomass variability using plant availability, outages and operating records to distinguish structural changes from temporary fluctuations.
+- **Interconnector resilience — System Planning Team and Interconnector Operations Team:** Test individual and simultaneous IFA/NSL outages during winter evening peaks, using actual available import capacity to estimate replacement supply needs.
+- **Operational planning — System Operations Team and Demand Forecasting Team:** Align monitoring with seasonal evening peak windows, investigate winter morning ramping and prepare for exceptional daytime demand troughs.
 
 ## Dataset Structure and ERD
 
 Each cleaned NESO dataset contains 87,648 half-hourly observations (2021–2025). The Power BI model uses a shared date dimension with one-to-many relationships to four analytical views.
 
-<p align="center"><a href="assets/erd.png"><img src="assets/erd.png" alt="Simplified Power BI entity relationship diagram" width="520"></a></p>
+<p align="center"><a href="assets/erd.png"><img src="assets/erd.png" alt="Simplified Power BI entity relationship diagram" width="460"></a></p>
 
 ## Insights Deep-Dive
 
@@ -96,7 +96,7 @@ _Changes use unrounded workbook values. Figures are rounded; pp denotes percenta
 </td>
 <td width="40%" valign="top">
 
-<p>Monthly generation and demand averaged 23.66 and 19.50 TWh respectively. Renewable growth contrasted with stable generation and lower demand.</p>
+<p>Monthly generation and national demand averaged 23.66 and 19.50 TWh respectively. Half-hourly demand levels averaged 26.69 GW, ranging from a minimum of 12.80 GW to a peak of 46.43 GW. Renewable growth contrasted with relatively stable generation and lower annual demand.</p>
 </td>
 </tr>
 </table>
