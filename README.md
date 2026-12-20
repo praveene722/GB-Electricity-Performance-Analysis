@@ -212,17 +212,6 @@ The Strategy Manager and System Planning Team should assess diversification and 
 </tr>
 </table>
 
-
-
-**Monthly seasonality and extremes (TWh)**
-
-| Metric | Highest monthly average | Lowest monthly average | Average gap (%) | Highest individual month | Lowest individual month |
-| :--- | ---: | ---: | ---: | ---: | ---: |
-| Total Generation | January 27.51 | June 21.30 | 29.18% | Jan 2025: 28.46 | Jun 2023: 20.23 |
-| Renewable Electricity | December 11.37 | July 7.82 | 45.37% | Dec 2025: 13.05 | Jul 2021: 5.87 |
-| National Demand | January 24.16 | June 16.45 | 46.89% | Jan 2021: 25.13 | Jun 2025: 15.73 |
-
-
 ### 2. Electricity Generation Mix
 
 Relatively stable total generation concealed a substantial redistribution between conventional sources, renewables and imports. The source and category comparisons distinguish which technologies gained or lost importance.
@@ -270,21 +259,6 @@ Relatively stable total generation concealed a substantial redistribution betwee
 <ul>
 <li><strong>Solar growth:</strong> Solar grew fastest among renewable technologies (+58.25%), while wind contributed the largest absolute increase. The Asset Manager should consider both growth measures, as a high growth rate can reflect a smaller starting base.</li>
 </ul>
-
-
-
-**Selected annual generation source values and shares**
-
-| Source | 2022 (TWh) | 2023 (TWh) | 2024 (TWh) | 2025 (TWh) | 2021 share | 2025 share | 5-year total (TWh) |
-| :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| Gas | 111.25 | 86.71 | 72.62 | 77.31 | 37.66% | 26.73% | 455.15 |
-| Wind | 77.22 | 78.95 | 82.65 | 85.85 | 21.83% | 29.68% | 386.84 |
-| Nuclear | 44.73 | 38.30 | 38.37 | 34.15 | 15.24% | 11.81% | 198.96 |
-| Imports | 16.27 | 33.50 | 44.04 | 43.99 | 10.30% | 15.21% | 167.14 |
-| Biomass | 14.97 | 13.36 | 18.82 | 19.93 | 6.68% | 6.89% | 86.10 |
-| Solar | 13.27 | 13.55 | 14.06 | 18.66 | 4.14% | 6.45% | 71.34 |
-| Coal | 4.27 | 2.76 | 1.57 | 0.000123 | 1.75% | 0.00% | 13.58 |
-
 
 _The 2025 coal value (0.00 TWh) and change (−100.00%) are rounded. The dataset retains a residual 0.000123 TWh (123 MWh). NESO describes 2025 as the first full calendar year without coal generation; this small residual does not establish continued coal-fired station operation ([NESO 2025 review](https://www.neso.energy/news/britains-energy-explained-2025-review))._
 
@@ -385,18 +359,6 @@ Wind’s share of renewable electricity peaked at 72.36% in 2023 before falling 
 
 Wind and solar drove 96.69% of net renewable growth; the Sustainability Manager and Asset Manager should consider this concentration when evaluating diversification.
 
-
-
-**Annual renewable source contribution (%)**
-
-| Source | 2021 | 2022 | 2023 | 2024 | 2025 |
-| :--- | ---: | ---: | ---: | ---: | ---: |
-| Wind | 64.62% | 70.98% | 72.36% | 69.39% | 67.17% |
-| Solar | 12.26% | 12.20% | 12.42% | 11.81% | 14.60% |
-| Biomass | 19.76% | 13.76% | 12.24% | 15.80% | 15.60% |
-| Hydro | 3.36% | 3.06% | 2.98% | 3.01% | 2.63% |
-
-
 #### Seasonal Renewable Generation — Solar partially offsets lower summer wind output
 
 <table width="100%">
@@ -423,16 +385,6 @@ Wind and solar drove 96.69% of net renewable growth; the Sustainability Manager 
 <li><strong>Seasonal imbalance:</strong> Winter renewables averaged 10.75 TWh/month, 33.31% above summer (8.06 TWh). Solar only partly offset lower wind, hydro and biomass.</li>
 <li><strong>Wind variability:</strong> Monthly output ranged from 2.54 TWh (July 2021) to 10.37 TWh (December 2023); investigate weather, capacity, availability and curtailment.</li>
 </ul>
-
-
-
-**Wind and solar monthly comparison (TWh)**
-
-| Source | Highest monthly average | Lowest monthly average | Highest individual month | Lowest individual month |
-| :--- | ---: | ---: | ---: | ---: |
-| Wind | Dec: 9.08 | Jul: 4.31 | Dec 2023: 10.37 | Jul 2021: 2.54 |
-| Solar | Jun: 2.05 | Dec: 0.27 | — | — |
-
 
 _Each seasonal average covers 15 calendar months; see Assumptions and Caveats for definitions._
 
@@ -564,18 +516,6 @@ _Scope: Nine interconnectors; Greenlink lacked usable flow data (see caveats)._
 
 _Positive = net imports; negative = net exports. Totals use unrounded values. Viking Link’s 2021–2022 entries are pre-operational periods, not evidence of measured zero flows._
 
-
-
-**IFA and NSL contribution to cross-border flows (2021–2025)**
-
-| Link | Gross imports (TWh) | Gross exports (TWh) | Net flow (TWh) | Gross import share | Net flow share |
-| :--- | ---: | ---: | ---: | ---: | ---: |
-| IFA | 39.73 | 7.04 | 32.69 | 23.84% | 29.90% |
-| NSL | 34.28 | 2.97 | 31.31 | 20.58% | 28.65% |
-| Combined | 74.01 | 10.02 | 64.00 | 44.42% | 58.55% |
-| All nine | 166.62 | 57.31 | 109.31 | 100.00% | 100.00% |
-
-
 The Interconnector Commercial Team and Interconnector Operations Team should compare flows with transfer capacity, outages and price differentials, accounting for commissioning dates. Volumes alone cannot establish efficiency, utilisation or profitability.
 
 ### 5. Seasonal and Hourly Demand Patterns
@@ -653,18 +593,6 @@ _Minimum and peak demand are individual half-hourly observations._
 
 The System Planning Team and Asset Manager should combine seasonal demand profiles with half-hourly plant availability and supply data to assess flexibility and storage needs. Actual ramping requires consecutive half-hourly records, not average hourly differences.
 
-
-
-**Selected demand averages (GW)**
-
-| Comparison | First average | Second average |
-| :--- | ---: | ---: |
-| Calendar month | January: 32.47 | August: 22.77 |
-| All-period hourly profile | 04:00: 20.13 | 18:00: 32.71 |
-| Winter morning profile | 05:00: 23.20 | 08:00: 33.12 |
-| 17:00 seasonal comparison | Winter: 39.36 | Summer: 26.05 |
-
-
 #### Extreme Demand Conditions — Average patterns conceal exceptional requirements
 
 <table width="100%">
@@ -690,19 +618,6 @@ The System Planning Team and Asset Manager should combine seasonal demand profil
 <ul>
 <li><strong>Persistent peaks:</strong> All five annual peaks occurred on winter evenings. Peak demand fell to 44.11 GW in 2023, then recovered to 45.92 GW in 2025.</li>
 </ul>
-
-
-
-**Annual demand extremes — dates and times**
-
-| Year | Minimum (GW) | Minimum date/time | Peak (GW) | Peak date/time |
-| :--- | ---: | ---: | ---: | ---: |
-| 2021 | 16.31 | 08 Aug 2021 05:30 | 46.43 | 07 Jan 2021 17:00 |
-| 2022 | 14.88 | 12 Jun 2022 05:00 | 46.15 | 15 Dec 2022 17:00 |
-| 2023 | 13.60 | 16 Jul 2023 05:30 | 44.11 | 23 Jan 2023 17:30 |
-| 2024 | 15.07 | 22 Aug 2024 04:30 | 45.20 | 15 Jan 2024 17:30 |
-| 2025 | 12.80 | 25 May 2025 14:30 | 45.92 | 09 Jan 2025 17:00 |
-
 
 _Times use GB local time, including daylight saving._
 
