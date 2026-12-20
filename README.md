@@ -49,7 +49,7 @@ This analysis uses NESO half-hourly data (2021–2025) to help the Executive Tea
 
 - **Generation (TWh):** Electricity across the generation mix, including imports and storage output.
 - **Renewable Electricity (TWh):** Electricity generated from renewable sources such as wind, solar, hydro and biomass.
-- **National Demand (TWh):** Electricity demand on Great Britain's transmission system, excluding power station consumption, pumped-storage pumping and interconnector exports.
+- **National Demand (TWh):** Electricity demand on Great Britain's transmission system; excluding power station consumption, pumped-storage pumping and interconnector exports (additional transmission demand).
 
 ## Executive Summary
 
@@ -416,7 +416,7 @@ The System Planning Team should test renewable complementarity using half-hourly
 <td width="60%" valign="top">
 
 <p><strong>Annual Generation and Demand Comparison (TWh)</strong></p>
-<a href="assets/tables/annual-generation-and-demand-comparison-twh.png"><img src="assets/tables/annual-generation-and-demand-comparison-twh.png" width="453" alt="Annual Generation and Demand Comparison (TWh). Year | Generation | National Demand | Additional TSD | TSD | Difference; 2021 | 284.87 | 248.30 | 11.11 | 259.41 | 25.45; 2022 | 289.78 | 233.21 | 27.13 | 260.35 | 29.44; 2023 | 274.60 | 228.21 | 16.28 | 244.49 | 30.11; 2024 | 280.94 | 230.90 | 17.09 | 248.00 | 32.94; 2025 | 289.23 | 229.14 | 21.07 | 250.21 | 39.02; Total | 1,419.42 | 1,169.78 | 92.69 | 1,262.47 | 156.96"></a><p><em>TSD = transmission system demand.</em></p>
+<a href="assets/tables/annual-generation-and-demand-comparison-twh.png"><img src="assets/tables/annual-generation-and-demand-comparison-twh.png" width="453" alt="Annual Generation and Demand Comparison (TWh). Year | Generation | National Demand | Additional TSD | TSD | Difference; 2021 | 284.87 | 248.30 | 11.11 | 259.41 | 25.45; 2022 | 289.78 | 233.21 | 27.13 | 260.35 | 29.44; 2023 | 274.60 | 228.21 | 16.28 | 244.49 | 30.11; 2024 | 280.94 | 230.90 | 17.09 | 248.00 | 32.94; 2025 | 289.23 | 229.14 | 21.07 | 250.21 | 39.02; Total | 1,419.42 | 1,169.78 | 92.69 | 1,262.47 | 156.96"></a><p><em>TSD = Transmission system demand (National demand + Additional transmission demand).</em></p>
 
 </td>
 <td width="40%" valign="top">
