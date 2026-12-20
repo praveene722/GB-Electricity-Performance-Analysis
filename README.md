@@ -57,12 +57,12 @@ Between 2021 and 2025, Great Britain recorded 1,419.42 TWh of total generation, 
 
 ### Key Findings
 
-- **Domestic generation weakened:** Total generation rose 1.53%; domestic generation declined by 3.86% and imports in the mix rose 49.88%.
-- **Renewables reshaped the mix:** Renewable output rose 32.82%; share grew from 33.78% to 44.19%. Renewables surpassed conventional generation in 2024 as wind overtook gas.
+- **Domestic generation weakened:** Total generation rose by 1.53%; domestic generation declined by 3.86% and imports in the mix rose by 49.88%.
+- **Renewables reshaped the mix:** Renewable output rose by 32.82%; share grew from 33.78% to 44.19%. Renewables surpassed conventional generation in 2024 as wind overtook gas.
 - **Concentrated growth:** Wind and solar drove 96.69% of renewable growth; solar offset about 40% of the seasonal wind reduction in energy terms.
 - **National demand contracted and stabilised:** Annual national demand declined by 7.72% between 2021 and 2025, from 248.30 to 229.14 TWh. Demand remained close to its 2023 low, indicating stabilisation rather than a sustained recovery.
 - **Import concentration:** IFA and NSL accounted for 58.55% of aggregate net imports; 2022 was the only net-exporting year.
-- **Peaks persisted:** Average demand level declined by 7.71%, but peak demand level declined by just 1.10%; the annual demand level range widened 9.95%.
+- **Peaks persisted:** Average demand level declined by 7.71%, but peak demand level declined by just 1.10%; the annual demand level range widened by 9.95%.
 
 ### Key Recommendations
 
@@ -114,7 +114,7 @@ _Changes use unrounded workbook values. Figures are rounded; pp denotes percenta
 <td width="40%" valign="middle">
 
 <ul>
-<li><strong>Contraction and recovery:</strong> Generation declined by 5.24% to 274.60 TWh in 2023, then recovered 5.33% to 289.23 TWh in 2025, just below its 2022 peak.</li>
+<li><strong>Contraction and recovery:</strong> Generation declined by 5.24% to 274.60 TWh in 2023, then recovered by 5.33% to 289.23 TWh in 2025, just below its 2022 peak.</li>
 <li><strong>Seasonality and extremes:</strong> January averaged 27.51 TWh, 29.18% above June (21.30 TWh).</li>
 </ul>
 
@@ -135,7 +135,7 @@ Monthly output ranged from 20.23 TWh (June 2023) to 28.46 TWh (January 2025).
 <td width="54%" valign="top">
 
 <ul>
-<li><strong>Domestic decline:</strong> Despite 1.53% total growth, domestic generation declined by 3.86% and imports rose 49.88%. Domestic share fell from 89.06% to 84.34%, so the Executive Team should distinguish supply recovery from domestic production.</li>
+<li><strong>Domestic decline:</strong> Despite 1.53% total growth, domestic generation declined by 3.86% and imports rose by 49.88%. Domestic share fell from 89.06% to 84.34%, so the Executive Team should distinguish supply recovery from domestic production.</li>
 </ul>
 
 </td>
@@ -154,7 +154,7 @@ Monthly output ranged from 20.23 TWh (June 2023) to 28.46 TWh (January 2025).
 <td width="40%" valign="middle">
 
 <ul>
-<li><strong>Sustained expansion:</strong> Renewable output rose every year, from 96.22 to 127.81 TWh (+32.82%); its share increased from 33.78% to 44.19% (+10.41 pp), despite limited total generation growth.</li>
+<li><strong>Sustained expansion:</strong> Renewable output rose every year, increasing by 32.82% from 96.22 to 127.81 TWh; its share increased by 10.41 pp from 33.78% to 44.19%, despite limited total generation growth.</li>
 </ul>
 
 </td>
@@ -162,7 +162,7 @@ Monthly output ranged from 20.23 TWh (June 2023) to 28.46 TWh (January 2025).
 </table>
 
 <ul>
-<li><strong>Uneven growth:</strong> Renewables grew only 0.29% in 2023, yet their share rose 2.19 pp as total generation declined by 5.24%. The Sustainability Manager should track volumes alongside shares.</li>
+<li><strong>Uneven growth:</strong> Renewables grew by only 0.29% in 2023, yet their share rose by 2.19 pp as total generation declined by 5.24%. The Sustainability Manager should track volumes alongside shares.</li>
 </ul>
 
 <ul>
@@ -245,9 +245,9 @@ Monthly output ranged from 20.23 TWh (June 2023) to 28.46 TWh (January 2025).
 <td width="54%" valign="top">
 
 <ul>
-<li><strong>Wind overtakes gas:</strong> Wind grew annually from 62.17 to 85.85 TWh (+38.07%), overtaking gas in 2024 and reaching 29.68% of generation in 2025.</li>
+<li><strong>Wind overtakes gas:</strong> Wind grew every year, increasing by 38.07% from 62.17 to 85.85 TWh, overtaking gas in 2024 and reaching 29.68% of generation in 2025.</li>
 <li><strong>Declining nuclear and coal generation:</strong> Nuclear output declined by 21.34%; coal fell from 4.97 TWh to effectively zero after Britain’s last coal-fired station, Ratcliffe-on-Soar, closed on 30 September 2024. Their combined share fell from 16.99% to 11.81%.</li>
-<li><strong>Import growth:</strong> Imports rose 49.88% and their share increased from 10.30% to 15.21%, overtaking nuclear in 2024.</li>
+<li><strong>Import growth:</strong> Imports rose by 49.88% and their share increased from 10.30% to 15.21%, overtaking nuclear in 2024.</li>
 </ul>
 
 </td>
@@ -255,7 +255,7 @@ Monthly output ranged from 20.23 TWh (June 2023) to 28.46 TWh (January 2025).
 </table>
 
 <ul>
-<li><strong>Solar growth:</strong> Solar grew fastest (+58.25%), but wind contributed the largest absolute increase. The Asset Manager should consider growth rates alongside volumes.</li>
+<li><strong>Solar growth:</strong> Solar grew fastest, by 58.25%, but wind contributed the largest absolute increase. The Asset Manager should consider growth rates alongside volumes.</li>
 </ul>
 
 _Coal rounds to 0.00 TWh in 2025 (−100.00%); the residual 123 MWh does not establish continued coal-fired operation. NESO’s 2025 review describes 2025 as the first full calendar year without coal generation._
@@ -343,7 +343,7 @@ Wind’s renewable share peaked at 72.36% in 2023 before falling to 67.17% in 20
 <td width="38%" valign="top">
 
 <ul>
-<li><strong>Solar acceleration:</strong> Solar grew 58.25%, with about two-thirds of the increase occurring in 2024–2025. Its renewable share rose from 12.26% to 14.60%.</li>
+<li><strong>Solar acceleration:</strong> Solar grew by 58.25%, with about two-thirds of the increase occurring in 2024–2025. Its renewable share rose from 12.26% to 14.60%.</li>
 </ul>
 
 </td>
@@ -351,7 +351,7 @@ Wind’s renewable share peaked at 72.36% in 2023 before falling to 67.17% in 20
 </table>
 
 <ul>
-<li><strong>Biomass variability:</strong> Biomass declined by 29.76% in 2021–2023, then recovered 49.22% to 19.93 TWh in 2025. Its renewable share nevertheless fell from 19.76% to 15.60%.</li>
+<li><strong>Biomass variability:</strong> Biomass declined by 29.76% in 2021–2023, then recovered by 49.22% to 19.93 TWh in 2025. Its renewable share nevertheless fell from 19.76% to 15.60%.</li>
 <li><strong>Hydro:</strong> Hydro remained the smallest renewable source. Output grew by 3.98%, but share fell from 3.36% to 2.63% as renewables expanded faster overall.</li>
 </ul>
 
@@ -440,16 +440,16 @@ Different accounting boundaries mean this difference cannot establish surplus, u
 
 <table width="100%">
 <tr>
-<td width="50%" valign="middle">
+<td width="62%" valign="middle">
 
 <a href="assets/interconnector_flows.png"><img src="assets/interconnector_flows.png" alt="Electricity imports and exports by interconnector" width="100%"></a>
 
 </td>
-<td width="50%" valign="middle">
+<td width="38%" valign="middle">
 
 <ul>
 <li><strong>Net importing position:</strong> Great Britain imported 166.62 TWh and exported 57.31 TWh across nine links, leaving 109.31 TWh of net imports.</li>
-<li><strong>Rising net imports:</strong> Annual net imports rose 28.58% (24.85 to 31.95 TWh), after peaking at 33.30 TWh in 2024.</li>
+<li><strong>Rising net imports:</strong> Annual net imports rose by 28.58% (24.85 to 31.95 TWh), after peaking at 33.30 TWh in 2024.</li>
 </ul>
 
 </td>
@@ -481,7 +481,7 @@ _Scope: Nine interconnectors; Greenlink lacked usable flow data (see caveats)._
 </table>
 
 <ul>
-<li><strong>Import recovery:</strong> Gross imports recovered from 16.24 TWh (2022) to 43.91 TWh (2024). In 2025, imports declined by 0.57%, exports rose 10.34% and net imports declined by 1.35 TWh.</li>
+<li><strong>Import recovery:</strong> Gross imports recovered from 16.24 TWh (2022) to 43.91 TWh (2024). In 2025, imports declined by 0.57%, exports rose by 10.34% and net imports declined by 1.35 TWh.</li>
 </ul>
 
 #### Individual Interconnector Performance
@@ -521,12 +521,12 @@ The Interconnector Operations Team should assess flow changes against operationa
 
 <table width="100%">
 <tr>
-<td width="50%" valign="middle">
+<td width="62%" valign="middle">
 
 <a href="assets/demand_heatmap.png"><img src="assets/demand_heatmap.png" alt="Average demand level by month and hour" width="100%"></a>
 
 </td>
-<td width="50%" valign="middle">
+<td width="38%" valign="middle">
 
 <ul>
 <li><strong>Peak timing:</strong> Average demand peaked at 17:00 in November–January, 19:00 in April–September and 18:00 in February, March and October.</li>
@@ -580,7 +580,7 @@ _Minimum and peak demand are individual half-hourly observations._
 
 <ul>
 <li><strong>Winter variability:</strong> Winter’s average hourly profile ranged from 22.42 GW (04:00) to 39.36 GW (17:00). This 16.94 GW range was about 87% larger than summer’s 9.08 GW.</li>
-<li><strong>Morning rise:</strong> Average winter demand rose 42.73%, from 23.20 GW at 05:00 to 33.12 GW at 08:00, highlighting a balancing window for the System Operations Team.</li>
+<li><strong>Morning rise:</strong> Average winter demand rose by 42.73%, from 23.20 GW at 05:00 to 33.12 GW at 08:00, highlighting a balancing window for the System Operations Team.</li>
 <li><strong>Evening contrast:</strong> At 17:00, winter demand averaged 39.36 GW, 13.32 GW above summer (26.05 GW).</li>
 </ul>
 
@@ -605,7 +605,7 @@ The System Planning Team and Asset Manager need consecutive half-hourly records 
 <ul>
 <li><strong>Maximum:</strong> The peak of 46.43 GW occurred on 7 January 2021 at 17:00, consistent with winter evening peaks.</li>
 <li><strong>Minimum:</strong> The minimum of 12.80 GW occurred on 25 May 2025 at 14:30, rather than during a typical overnight trough.</li>
-<li><strong>Wider demand range:</strong> Average demand declined by 7.71%, the minimum 21.50% and the peak just 1.10%. The annual range widened 9.95% (30.12 to 33.12 GW), highlighting balancing needs at both extremes.</li>
+<li><strong>Wider demand range:</strong> Average demand declined by 7.71%, the minimum by 21.50% and the peak by just 1.10%. The annual range widened by 9.95% (30.12 to 33.12 GW), highlighting balancing needs at both extremes.</li>
 </ul>
 
 </td>
