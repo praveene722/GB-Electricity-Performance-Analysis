@@ -26,7 +26,7 @@
 
 ## Project Background
 
-This independent analysis uses NESO half-hourly data (2021–2025) to help the Executive Team and stakeholders in strategy, sustainability and operations assess Great Britain's electricity supply, generation mix and demand.
+This analysis uses NESO half-hourly data (2021–2025) to help the Executive Team and stakeholders in strategy, sustainability and operations assess Great Britain's electricity supply, generation mix and demand.
 
 ### Business Objectives
 
