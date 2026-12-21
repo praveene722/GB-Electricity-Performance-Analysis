@@ -75,9 +75,9 @@ Between 2021 and 2025, Great Britain recorded 1,419.42 TWh of total generation, 
 
 ## Dataset Structure and ERD
 
-Each cleaned NESO dataset contains 87,648 half-hourly observations (2021–2025). The Power BI model uses a shared date dimension with one-to-many relationships to four analytical views.
+The NESO datasets were prepared in Power Query, producing two cleaned CSVs with 87,648 half-hourly observations each (2021–2025). These were imported into SQL Server, where four analytical views were created and connected to a shared date dimension in Power BI through one-to-many relationships.
 
-<p align="center"><a href="assets/erd.png"><img src="assets/erd.png" alt="Simplified Power BI entity relationship diagram" width="360"></a></p>
+<p align="center"><a href="assets/erd.png"><img src="assets/erd.png" alt="End-to-end data lineage and Power BI entity relationship diagram" width="780"></a></p>
 
 ## Insights Deep-Dive
 
