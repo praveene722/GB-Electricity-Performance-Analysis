@@ -38,7 +38,7 @@ This analysis uses NESO half-hourly data (2021–2025) to help the Executive Tea
 
 ### Project Resources
 
-- See the interactive dashboard: [Power BI dashboard](03_Dashboard/GB_Electricity_Dashboard.pbix).
+- Download and view the interactive dashboard: [Power BI dashboard](03_Dashboard/GB_Electricity_Dashboard.pbix).
 - See the raw data, data preparation and clean data: [Data files](01_Data/).
 - See the SQL queries used for data validation, modelling, reconciliation and KPI checks: [Data validation](02_SQL_Queries/01_Data_Validation.sql), [Data modelling](02_SQL_Queries/02_Data_Modelling.sql), [Data reconciliation](02_SQL_Queries/03_Data_Reconciliation.sql), [KPI validation](02_SQL_Queries/04_KPI_Validation.sql).
 - See the workbook with calculations and tables supporting the findings: [Supporting analysis](04_Supporting_Analysis/GB_Electricity_Supporting_Analysis.xlsx).
