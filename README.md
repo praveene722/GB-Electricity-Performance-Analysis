@@ -62,13 +62,13 @@ Between 2021 and 2025, Great Britain recorded 1,419.42 TWh of total generation, 
 - **Concentrated growth:** Wind and solar drove 96.69% of renewable growth; solar offset about 40% of the seasonal wind reduction in energy terms.
 - **National demand contracted and stabilised:** Annual national demand declined by 7.72% between 2021 and 2025, from 248.30 to 229.14 TWh. Demand remained close to its 2023 low, indicating stabilisation rather than a sustained recovery.
 - **Import concentration:** IFA and NSL accounted for 58.55% of aggregate net imports; 2022 was the only net-exporting year.
-- **Peaks persisted:** Average demand level declined by 7.71%, but peak demand level declined by just 1.10%; the annual demand level range widened by 9.95%.
+- **Peaks persisted:** Average demand level declined by 7.72%, but peak demand level declined by just 1.10%; the annual demand level range widened by 9.95%.
 
 ### Key Recommendations
 
 - **Domestic generation — Executive Team and Strategy Manager:** Track domestic output and import contribution quarterly, and test reduced-import scenarios to assess replacement energy and supply adequacy.
 - **Renewable diversification — Sustainability Manager and Strategy Manager:** Assess how additional solar could complement lower summer wind output using half-hourly generation and demand profiles. Track renewable volumes alongside percentage shares.
-- **Capacity planning — System Planning Team:** Retain the historical 46.43 GW peak as a stress-test benchmark and assess flexible generation, storage and demand-side response before revising capacity requirements.
+- **Capacity planning — System Planning Team:** Retain the historical 46.43 GW national demand peak as a stress-test benchmark and assess flexible generation, storage and demand-side response before revising capacity requirements.
 - **Generation portfolio — Asset Manager and Operations Manager:** Investigate gas and nuclear declines and biomass variability using plant availability, outages and operating records to distinguish structural changes from temporary fluctuations.
 - **Interconnector resilience — System Planning Team and Interconnector Operations Team:** Test individual and simultaneous IFA/NSL outages during winter evening peaks, using actual available import capacity to estimate replacement supply needs.
 - **Operational planning — System Operations Team and Demand Forecasting Team:** Align monitoring with seasonal evening peak windows, investigate winter morning ramping and prepare for exceptional daytime demand troughs.
@@ -204,7 +204,7 @@ Monthly output ranged from 20.23 TWh (June 2023) to 28.46 TWh (January 2025).
 <td width="48%" valign="top">
 
 <ul>
-<li><strong>Persistent peaks:</strong> Peak demand level declined by just 1.10% (46.43 to 45.92 GW), despite a 7.72% decline in annual national demand (TWh). The System Planning Team should not equate lower annual consumption with lower peak capacity needs.</li>
+<li><strong>Persistent peaks:</strong> Peak demand level declined by just 1.10% (46.43 to 45.92 GW), despite a 7.72% decline in annual national demand (TWh). The System Planning Team should not equate lower annual national demand with lower peak capacity needs.</li>
 </ul>
 
 </td>
@@ -255,7 +255,7 @@ Monthly output ranged from 20.23 TWh (June 2023) to 28.46 TWh (January 2025).
 </table>
 
 <ul>
-<li><strong>Solar growth:</strong> Solar grew fastest, by 58.25%, but wind contributed the largest absolute increase. The Asset Manager should consider growth rates alongside volumes.</li>
+<li><strong>Solar growth:</strong> Solar recorded the highest growth rate among renewable sources (58.25%), while wind contributed the largest absolute increase. The Asset Manager should consider growth rates alongside volumes.</li>
 </ul>
 
 _Coal rounds to 0.00 TWh in 2025 (−100.00%); the residual 123 MWh does not establish continued coal-fired operation. 2025 was the first full calendar year without coal generation (NESO)._
@@ -597,7 +597,7 @@ The System Planning Team and Asset Manager need consecutive half-hourly records 
 <td width="54%" valign="top">
 
 <p><strong>Annual Electricity Demand Levels (2021–2025)</strong></p>
-<a href="assets/tables/annual-electricity-demand-levels-2021-2025.png"><img src="assets/tables/annual-electricity-demand-levels-2021-2025.png" width="405" alt="Annual Electricity Demand Levels (2021–2025). Year | Minimum (GW) | Average (GW) | Peak (GW) | Range (GW); 2021 | 16.31 | 28.35 | 46.43 | 30.12; 2022 | 14.88 | 26.62 | 46.15 | 31.27; 2023 | 13.60 | 26.05 | 44.11 | 30.51; 2024 | 15.07 | 26.29 | 45.20 | 30.13; 2025 | 12.80 | 26.16 | 45.92 | 33.12; Overall change | −21.50% | −7.71% | −1.10% | +9.95%"></a>
+<a href="assets/tables/annual-electricity-demand-levels-2021-2025.png"><img src="assets/tables/annual-electricity-demand-levels-2021-2025.png" width="405" alt="Annual Electricity Demand Levels (2021–2025). Year | Minimum (GW) | Average (GW) | Peak (GW) | Range (GW); 2021 | 16.31 | 28.35 | 46.43 | 30.12; 2022 | 14.88 | 26.62 | 46.15 | 31.27; 2023 | 13.60 | 26.05 | 44.11 | 30.51; 2024 | 15.07 | 26.29 | 45.20 | 30.13; 2025 | 12.80 | 26.16 | 45.92 | 33.12; Overall change | −21.50% | −7.72% | −1.10% | +9.95%"></a>
 
 </td>
 <td width="46%" valign="top">
@@ -605,7 +605,7 @@ The System Planning Team and Asset Manager need consecutive half-hourly records 
 <ul>
 <li><strong>Maximum:</strong> The peak of 46.43 GW occurred on 7 January 2021 at 17:00, consistent with winter evening peaks.</li>
 <li><strong>Minimum:</strong> The minimum of 12.80 GW occurred on 25 May 2025 at 14:30, rather than during a typical overnight trough.</li>
-<li><strong>Wider demand range:</strong> Average demand declined by 7.71%, the minimum by 21.50% and the peak by just 1.10%. The annual range widened by 9.95% (30.12 to 33.12 GW), highlighting balancing needs at both extremes.</li>
+<li><strong>Wider demand range:</strong> Average demand declined by 7.72%, the minimum by 21.50% and the peak by just 1.10%. The annual range widened by 9.95% (30.12 to 33.12 GW), highlighting balancing needs at both extremes.</li>
 </ul>
 
 </td>
@@ -635,7 +635,7 @@ The System Operations Team should test embedded solar, weather and calendar effe
 
 ### 3. Investigate persistent peak demand before revising capacity requirements
 
-- System Planning Team: Retain 46.43 GW as a historical stress-test benchmark alongside updated forecasts.
+- System Planning Team: Retain the 46.43 GW historical national demand peak as a stress-test benchmark alongside updated forecasts.
 - Assess December–February supply adequacy (16:00–20:00) and flexibility using half-hourly demand, renewable and conventional generation availability, interconnectors, storage and demand-side response.
 - Avoid proportionate capacity cuts based solely on annual demand.
 
@@ -709,8 +709,8 @@ The System Operations Team should test embedded solar, weather and calendar effe
 <td width="50%" valign="top">
 
 <ul>
-<li><strong>Interconnector comparability:</strong> Commissioning dates for NSL (Oct 2021), ElecLink (May 2022) and Viking Link (Dec 2023) limit comparability between partial and full operational years (National Grid and Getlink).</li>
-<li><strong>Interconnector measures:</strong> Generation imports are positive net imports; demand data show directional flows. Net contribution uses aggregate net imports, reduced by net exports. Energy flows cannot establish utilisation, efficiency, profitability or dependable capacity.</li>
+<li><strong>Interconnector comparability:</strong> Commissioning dates for IFA2 (Jan 2021), NSL (Oct 2021), ElecLink (May 2022) and Viking Link (Dec 2023) limit comparability between partial and full operational years (National Grid and Getlink).</li>
+<li><strong>Interconnector measures:</strong> The generation mix imports field and directional interconnector flows represent different measures and are not directly interchangeable. Net contribution uses aggregate net imports, reduced by net exports. Energy flows cannot establish utilisation, efficiency, profitability or dependable capacity.</li>
 <li><strong>Units:</strong> Half-hourly MW × 0.5 = MWh; total MWh ÷ 1,000,000 = TWh. Demand levels use GW; shares use aggregated volumes rather than averaged percentages.</li>
 <li><strong>Time:</strong> Winter Dec–Feb; spring Mar–May; summer Jun–Aug; autumn Sep–Nov. Hourly demand uses GMT/BST. Monthly energy varies with month length.</li>
 <li><strong>Generation performance:</strong> Output cannot establish capacity, capacity factors, efficiency or profitability. Weather, maintenance, availability, curtailment, fuel costs and dispatch effects are not quantified.</li>
