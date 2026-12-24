@@ -42,7 +42,7 @@ This analysis uses NESO half-hourly generation mix and demand data (2021–2025)
 - See the raw data, data preparation and clean data: [Data files](01_Data/).
 - See the SQL queries used for data validation, modelling, reconciliation and KPI checks: [Data validation](02_SQL_Queries/01_Data_Validation.sql), [Data modelling](02_SQL_Queries/02_Data_Modelling.sql), [Data reconciliation](02_SQL_Queries/03_Data_Reconciliation.sql), [KPI validation](02_SQL_Queries/04_KPI_Validation.sql).
 - See the workbook with calculations and tables supporting the findings: [Supporting analysis](04_Supporting_Analysis/GB_Electricity_Supporting_Analysis.xlsx).
-- See the project setup and methodology, data quality checks, key insights and recommendations: [Project Documentation](05_Documentation/GB_Electricity_Project_Documentation.xlsx).
+- See the project setup and methodology, data quality checks, insights and recommendations: [Project Documentation](05_Documentation/GB_Electricity_Project_Documentation.xlsx).
 
 ## North Star Metrics
 
